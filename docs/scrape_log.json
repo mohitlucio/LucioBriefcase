@@ -1,43 +1,81 @@
 {
-  "started_at": "2026-12-02 01:58:44 UTC",
-  "finished_at": "2026-12-02 02:08:27 UTC",
-  "duration_seconds": 582.8,
+  "started_at": "2026-12-03 06:54:37 UTC",
+  "finished_at": "2026-12-03 07:06:53 UTC",
+  "duration_seconds": 735.3,
   "date_range": {
     "from": "2026-12-01",
     "to": "2026-12-31"
   },
   "total_sources": 93,
   "sources_scraped": 93,
-  "sources_ok": 7,
+  "sources_ok": 16,
   "sources_error": 9,
-  "sources_empty": 77,
-  "total_documents": 43,
-  "docs_with_pdf": 38,
-  "docs_without_pdf": 5,
+  "sources_empty": 68,
+  "total_documents": 63,
+  "docs_with_pdf": 52,
+  "docs_without_pdf": 11,
   "source_details": [
     {
       "key": "RHP",
       "label": "RHP",
       "category": "",
       "website_url": "",
-      "status": "empty",
+      "status": "ok",
       "error": null,
-      "doc_count": 0,
+      "doc_count": 2,
       "docs_with_pdf": 0,
-      "docs_without_pdf": 0,
-      "documents": []
+      "docs_without_pdf": 2,
+      "documents": [
+        {
+          "title": "Gujarat Victory Forgings Limited – RHP",
+          "date": "02 Dec 2026",
+          "date_iso": "2026-12-02",
+          "page_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-rhp_80600.html",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "80600"
+        },
+        {
+          "title": "Mehta Hitech Industries Limited- RHP",
+          "date": "01 Dec 2026",
+          "date_iso": "2026-12-01",
+          "page_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/mehta-hitech-industries-limited-rhp_82713.html",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "82713"
+        }
+      ]
     },
     {
       "key": "DRHP",
       "label": "DRHP",
       "category": "",
       "website_url": "",
-      "status": "empty",
+      "status": "ok",
       "error": null,
-      "doc_count": 0,
+      "doc_count": 2,
       "docs_with_pdf": 0,
-      "docs_without_pdf": 0,
-      "documents": []
+      "docs_without_pdf": 2,
+      "documents": [
+        {
+          "title": "Razorpay Software Limited – UDRHP-I",
+          "date": "03 Dec 2026",
+          "date_iso": "2026-12-03",
+          "page_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/razorpay-software-limited-udrhp-i_83084.html",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "83084"
+        },
+        {
+          "title": "Meganet Technologies Global Limited – DRHP",
+          "date": "02 Dec 2026",
+          "date_iso": "2026-12-02",
+          "page_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/meganet-technologies-global-limited-drhp_82612.html",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "82612"
+        }
+      ]
     },
     {
       "key": "RIGHTS_LOF",
@@ -152,12 +190,22 @@
       "label": "SEBI_INFORMAL",
       "category": "",
       "website_url": "",
-      "status": "empty",
+      "status": "ok",
       "error": null,
-      "doc_count": 0,
+      "doc_count": 1,
       "docs_with_pdf": 0,
-      "docs_without_pdf": 0,
-      "documents": []
+      "docs_without_pdf": 1,
+      "documents": [
+        {
+          "title": "Request for Informal Guidance by way of an Interpretive Letter under the Securities and Exchange Board of India (Informal Guidance) Scheme, 2025 regarding provisions of Securities and Exchange Board of India (Mutual Funds) Regulations, 2026, Master Circular for Mutual Funds dated March 20, 2026, Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015",
+          "date": "02 Dec 2026",
+          "date_iso": "2026-12-02",
+          "page_url": "https://www.sebi.gov.in/enforcement/informal-guidance/dec-2026/request-for-informal-guidance-by-way-of-an-interpretive-letter-under-the-securities-and-exchange-board-of-india-informal-guidance-scheme-2025-regarding-provisions-of-securities-and-exchange-board-o-_82862.html",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "82862"
+        }
+      ]
     },
     {
       "key": "SEBI_CONSULT",
@@ -512,24 +560,44 @@
       "label": "INX_CIRC",
       "category": "",
       "website_url": "",
-      "status": "empty",
+      "status": "ok",
       "error": null,
-      "doc_count": 0,
-      "docs_with_pdf": 0,
+      "doc_count": 1,
+      "docs_with_pdf": 1,
       "docs_without_pdf": 0,
-      "documents": []
+      "documents": [
+        {
+          "title": "[20261202-1] Establishment of U.S.$5,000,000,000 Medium Term Note Programme on Global Securities Market by Bajaj Finance Limited",
+          "date": "02 Dec 2026",
+          "date_iso": "2026-12-02",
+          "page_url": "https://www.indiainx.com/markets/CircularsLR.aspx",
+          "pdf_url": "https://www.indiainx.com/circulars/20261202-1/20261202-1.pdf",
+          "has_pdf": true,
+          "id": "inx_circ_20261202-1"
+        }
+      ]
     },
     {
       "key": "INX_ISSUER",
       "label": "INX_ISSUER",
       "category": "",
       "website_url": "",
-      "status": "empty",
+      "status": "ok",
       "error": null,
-      "doc_count": 0,
-      "docs_with_pdf": 0,
+      "doc_count": 1,
+      "docs_with_pdf": 1,
       "docs_without_pdf": 0,
-      "documents": []
+      "documents": [
+        {
+          "title": "Bajaj Finance Limited — U.S.$5,000,000,000 Medium Term Note Programme",
+          "date": "01 Dec 2026",
+          "date_iso": "2026-12-01",
+          "page_url": "https://www.indiainx.com/static/issuer_details.aspx",
+          "pdf_url": "https://www.indiainx.com/IssuerDetails/BajajFinLtd021226.pdf",
+          "has_pdf": true,
+          "id": "inx_iss_u_s__5_000_000_000_medium_term_2026-12-01"
+        }
+      ]
     },
     {
       "key": "TG_RERA_ADJ",
@@ -550,8 +618,8 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 34,
-      "docs_with_pdf": 34,
+      "doc_count": 35,
+      "docs_with_pdf": 35,
       "docs_without_pdf": 0,
       "documents": [
         {
@@ -564,11 +632,11 @@
           "id": "tgrera_TG_RERA_AUTH_0"
         },
         {
-          "title": "Order Complaint No.322 of 2026",
+          "title": "Order Complaint No.723 of 2025",
           "date": "01 Dec 2026",
           "date_iso": "2026-12-01",
           "page_url": "https://rera.telangana.gov.in/586784u3y5dsgfg-TG-RERA-45678jklshihnfgsfdg",
-          "pdf_url": "https://rera.telangana.gov.in/Home/ShowPdf?pdffilename=BU_011226202144315.pdf",
+          "pdf_url": "https://rera.telangana.gov.in/Home/ShowPdf?pdffilename=BU_031226112036775.pdf",
           "has_pdf": true,
           "id": "tgrera_TG_RERA_AUTH_1"
         },
@@ -852,13 +920,22 @@
           "id": "tgrera_TG_RERA_AUTH_32"
         },
         {
+          "title": "Order Complaint No.322 of 2026",
+          "date": "01 Dec 2026",
+          "date_iso": "2026-12-01",
+          "page_url": "https://rera.telangana.gov.in/586784u3y5dsgfg-TG-RERA-45678jklshihnfgsfdg",
+          "pdf_url": "https://rera.telangana.gov.in/Home/ShowPdf?pdffilename=BU_011226202144315.pdf",
+          "has_pdf": true,
+          "id": "tgrera_TG_RERA_AUTH_33"
+        },
+        {
           "title": "Order Complaint No. 291 of 2026",
           "date": "01 Dec 2026",
           "date_iso": "2026-12-01",
           "page_url": "https://rera.telangana.gov.in/586784u3y5dsgfg-TG-RERA-45678jklshihnfgsfdg",
           "pdf_url": "https://rera.telangana.gov.in/Home/ShowPdf?pdffilename=BU_011226191623458.pdf",
           "has_pdf": true,
-          "id": "tgrera_TG_RERA_AUTH_33"
+          "id": "tgrera_TG_RERA_AUTH_34"
         }
       ]
     },
@@ -953,10 +1030,19 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 1,
-      "docs_with_pdf": 1,
+      "doc_count": 2,
+      "docs_with_pdf": 2,
       "docs_without_pdf": 0,
       "documents": [
+        {
+          "title": "H-REAT-826-2025 — Ms Emaar India Limited vs MAYANK MEHTA",
+          "date": "01 Dec 2026",
+          "date_iso": "2026-12-01",
+          "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
+          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzIzNjQ5",
+          "has_pdf": true,
+          "id": "hr_reat_H-REAT-826-2025_0"
+        },
         {
           "title": "H-REAT-481-2026 — M/s Pareena Infrastructure Private Limited vs NANDAN SINGH NAYAL",
           "date": "01 Dec 2026",
@@ -964,7 +1050,7 @@
           "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
           "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzIzNDUz",
           "has_pdf": true,
-          "id": "hr_reat_H-REAT-481-2026_0"
+          "id": "hr_reat_H-REAT-481-2026_1"
         }
       ]
     },
@@ -1067,12 +1153,31 @@
       "label": "IBBI_ADM",
       "category": "",
       "website_url": "",
-      "status": "empty",
+      "status": "ok",
       "error": null,
-      "doc_count": 0,
-      "docs_with_pdf": 0,
+      "doc_count": 2,
+      "docs_with_pdf": 2,
       "docs_without_pdf": 0,
-      "documents": []
+      "documents": [
+        {
+          "title": "In the matter of DELIUS PHARMACEUTICALS PRIVATE LIMITED [147(PB)/2026]",
+          "date": "01 Dec 2026",
+          "date_iso": "2026-12-01",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
+        },
+        {
+          "title": "In the matter of INTERNATIONAL AMUSEMENT LIMITED [C.P. (IB) No. 318(PB)/2026]",
+          "date": "01 Dec 2026",
+          "date_iso": "2026-12-01",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
+        }
+      ]
     },
     {
       "key": "EU_MERGER",
@@ -1081,10 +1186,28 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 4,
-      "docs_with_pdf": 0,
+      "doc_count": 6,
+      "docs_with_pdf": 2,
       "docs_without_pdf": 4,
       "documents": [
+        {
+          "title": "[M.12684] AMTRUST BERMUDA I / BIG WAKAM",
+          "date": "02 Dec 2026",
+          "date_iso": "2026-12-02",
+          "page_url": "https://competition-cases.ec.europa.eu/cases/M.12684",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "eu_m_M_12684"
+        },
+        {
+          "title": "[M.12645] STANDARD LIFE / CVC / PRUDENTIAL FINANCIAL / STANDARD LIFE ASSURANCE",
+          "date": "02 Dec 2026",
+          "date_iso": "2026-12-02",
+          "page_url": "https://competition-cases.ec.europa.eu/cases/M.12645",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "eu_m_M_12645"
+        },
         {
           "title": "[M.12566] TRITON FUND 6 / BUREAU VERITAS (GLOBAL FUEL TIC DIVISION)",
           "date": "01 Dec 2026",
@@ -1108,8 +1231,8 @@
           "date": "01 Dec 2026",
           "date_iso": "2026-12-01",
           "page_url": "https://competition-cases.ec.europa.eu/cases/M.12603",
-          "pdf_url": "",
-          "has_pdf": false,
+          "pdf_url": "https://ec.europa.eu/competition/mergers/cases1/202649/M_12603_74.pdf",
+          "has_pdf": true,
           "id": "eu_m_M_12603"
         },
         {
@@ -1117,8 +1240,8 @@
           "date": "01 Dec 2026",
           "date_iso": "2026-12-01",
           "page_url": "https://competition-cases.ec.europa.eu/cases/M.12568",
-          "pdf_url": "",
-          "has_pdf": false,
+          "pdf_url": "https://ec.europa.eu/competition/mergers/cases1/202649/M_12568_103.pdf",
+          "has_pdf": true,
           "id": "eu_m_M_12568"
         }
       ]
@@ -1284,24 +1407,44 @@
       "label": "UK_CAT",
       "category": "",
       "website_url": "",
-      "status": "empty",
+      "status": "ok",
       "error": null,
-      "doc_count": 0,
-      "docs_with_pdf": 0,
+      "doc_count": 1,
+      "docs_with_pdf": 1,
       "docs_without_pdf": 0,
-      "documents": []
+      "documents": [
+        {
+          "title": "14337722 Dr Liza Lovdahl Gormsen v Meta Platforms, Inc. and Others - Ruling (Disclosure)",
+          "date": "02 Dec 2026",
+          "date_iso": "2026-12-02",
+          "page_url": "https://www.catribunal.org.uk/judgments",
+          "pdf_url": "https://www.catribunal.org.uk/sites/cat/files/2026-12/14337722%20Dr%20Liza%20Lovdahl%20Gormsen%20v%20Meta%20Platforms%2C%20Inc.%20and%20Others%20-%20Ruling%20%28Disclosure%29%20%2002%20Dec%202026.pdf",
+          "has_pdf": true,
+          "id": "cat_2026-12_14337722_Dr_Liza_Lovdahl_Gormsen_v_Meta_"
+        }
+      ]
     },
     {
       "key": "UK_CMA_MERGERS",
       "label": "UK_CMA_MERGERS",
       "category": "",
       "website_url": "",
-      "status": "empty",
+      "status": "ok",
       "error": null,
-      "doc_count": 0,
-      "docs_with_pdf": 0,
+      "doc_count": 1,
+      "docs_with_pdf": 1,
       "docs_without_pdf": 0,
-      "documents": []
+      "documents": [
+        {
+          "title": "Vivisol / Air Liquide (home oxygen services business) merger inquiry",
+          "date": "02 Dec 2026",
+          "date_iso": "2026-12-02",
+          "page_url": "https://www.gov.uk/cma-cases/vivisol-slash-air-liquide-home-oxygen-services-business-merger-inquiry",
+          "pdf_url": "https://assets.publishing.service.gov.uk/media/6afe99192ee8ec8187b570fa/Summary_of_phase_1_decision.pdf",
+          "has_pdf": true,
+          "id": "govuk_ash-air-liquide-home-oxygen-services-business-merger-inquiry"
+        }
+      ]
     },
     {
       "key": "UK_CMA_NONMERGER",
@@ -1322,10 +1465,28 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 1,
-      "docs_with_pdf": 1,
+      "doc_count": 3,
+      "docs_with_pdf": 3,
       "docs_without_pdf": 0,
       "documents": [
+        {
+          "title": "Mr C Tucker v Gaiger Brothers Ltd: [2026] EAT 190",
+          "date": "02 Dec 2026",
+          "date_iso": "2026-12-02",
+          "page_url": "https://www.gov.uk/employment-appeal-tribunal-decisions/mr-c-tucker-v-gaiger-brothers-ltd-2026-eat-190",
+          "pdf_url": "https://assets.publishing.service.gov.uk/media/6b0ffbc5aff8a57535c695da/Mr_C_Tucker_v_Gaiger_Brothers_Ltd__2026__EAT_190.pdf",
+          "has_pdf": true,
+          "id": "govuk_nal-decisions_mr-c-tucker-v-gaiger-brothers-ltd-2026-eat-190"
+        },
+        {
+          "title": "Mr T Sato v C & A Inns Ltd: [2026] EAT 186",
+          "date": "02 Dec 2026",
+          "date_iso": "2026-12-02",
+          "page_url": "https://www.gov.uk/employment-appeal-tribunal-decisions/mr-t-sato-v-c-and-a-inns-ltd-2026-eat-186",
+          "pdf_url": "https://assets.publishing.service.gov.uk/media/6b0ff3ef722f1efbafe971cf/Mr_T_Sato_v_C___A_Inns_Ltd__2026__EAT_186.pdf",
+          "has_pdf": true,
+          "id": "govuk_tribunal-decisions_mr-t-sato-v-c-and-a-inns-ltd-2026-eat-186"
+        },
         {
           "title": "Royal Mail Group Ltd v Ms F Hagi: [2026] EAT 185",
           "date": "01 Dec 2026",
@@ -1392,10 +1553,28 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 1,
-      "docs_with_pdf": 1,
+      "doc_count": 3,
+      "docs_with_pdf": 3,
       "docs_without_pdf": 0,
       "documents": [
+        {
+          "title": "Akpoveya Aghoghogbe v The Commissioners for HMRC",
+          "date": "01 Dec 2026",
+          "date_iso": "2026-12-01",
+          "page_url": "https://caselaw.nationalarchives.gov.uk/ukftt/tc/2026/1631",
+          "pdf_url": "https://assets.caselaw.nationalarchives.gov.uk/d-7aa1c7d3-0d4a-4883-994a-b6a2d7dead00/d-7aa1c7d3-0d4a-4883-994a-b6a2d7dead00.pdf",
+          "has_pdf": true,
+          "id": "na_1631"
+        },
+        {
+          "title": "S E A Transport Limited v The Commissioners for HMRC",
+          "date": "01 Dec 2026",
+          "date_iso": "2026-12-01",
+          "page_url": "https://caselaw.nationalarchives.gov.uk/ukftt/tc/2026/1630",
+          "pdf_url": "https://assets.caselaw.nationalarchives.gov.uk/d-edf05540-4976-435e-a78d-65849a9e96dd/d-edf05540-4976-435e-a78d-65849a9e96dd.pdf",
+          "has_pdf": true,
+          "id": "na_1630"
+        },
         {
           "title": "Raymond O'Rourke v The Commissioners for HMRC",
           "date": "01 Dec 2026",
@@ -1482,12 +1661,22 @@
       "label": "SEBI_AIF",
       "category": "",
       "website_url": "",
-      "status": "empty",
+      "status": "ok",
       "error": null,
-      "doc_count": 0,
+      "doc_count": 1,
       "docs_with_pdf": 0,
-      "docs_without_pdf": 0,
-      "documents": []
+      "docs_without_pdf": 1,
+      "documents": [
+        {
+          "title": "Securities and Exchange Board of India (Alternative Investment Funds) Regulations, 2012 [Last amended on April 25, 2024]",
+          "date": "02 Dec, 2026",
+          "date_iso": "2026-12-02",
+          "page_url": "https://www.sebi.gov.in/legal/regulations/apr-2024/securities-and-exchange-board-of-india-alternative-investment-funds-regulations-2012-last-amended-on-april-25-2024-_83102.html",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "sebi_reg_83102"
+        }
+      ]
     },
     {
       "key": "RBI_FEMA_DIR",
