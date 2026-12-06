@@ -1,7 +1,7 @@
 {
-  "started_at": "2026-12-06 07:07:55 UTC",
-  "finished_at": "2026-12-06 07:18:02 UTC",
-  "duration_seconds": 607.6,
+  "started_at": "2026-12-06 20:17:47 UTC",
+  "finished_at": "2026-12-06 20:27:17 UTC",
+  "duration_seconds": 569.6,
   "date_range": {
     "from": "2026-12-01",
     "to": "2026-12-31"
@@ -9,8 +9,8 @@
   "total_sources": 93,
   "sources_scraped": 93,
   "sources_ok": 19,
-  "sources_error": 11,
-  "sources_empty": 63,
+  "sources_error": 9,
+  "sources_empty": 65,
   "total_documents": 89,
   "docs_with_pdf": 73,
   "docs_without_pdf": 16,
@@ -564,8 +564,8 @@
       "label": "IRDAI_CIRC",
       "category": "",
       "website_url": "",
-      "status": "error",
-      "error": "The read operation timed out",
+      "status": "empty",
+      "error": null,
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -576,8 +576,8 @@
       "label": "IRDAI_REGS",
       "category": "",
       "website_url": "",
-      "status": "error",
-      "error": "The read operation timed out",
+      "status": "empty",
+      "error": null,
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -1260,7 +1260,7 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
         },
         {
-          "title": "In the matter of DELIUS PHARMACEUTICALS PRIVATE LIMITED [147(PB)/2026]",
+          "title": "In the matter of INTERNATIONAL AMUSEMENT LIMITED [C.P. (IB) No. 318(PB)/2026]",
           "date": "01 Dec 2026",
           "date_iso": "2026-12-01",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
@@ -1269,7 +1269,7 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
         },
         {
-          "title": "In the matter of INTERNATIONAL AMUSEMENT LIMITED [C.P. (IB) No. 318(PB)/2026]",
+          "title": "In the matter of DELIUS PHARMACEUTICALS PRIVATE LIMITED [147(PB)/2026]",
           "date": "01 Dec 2026",
           "date_iso": "2026-12-01",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
