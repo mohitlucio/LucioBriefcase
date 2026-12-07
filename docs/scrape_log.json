@@ -1,19 +1,19 @@
 {
-  "started_at": "2026-12-06 20:17:47 UTC",
-  "finished_at": "2026-12-06 20:27:17 UTC",
-  "duration_seconds": 569.6,
+  "started_at": "2026-12-07 07:44:21 UTC",
+  "finished_at": "2026-12-07 07:54:06 UTC",
+  "duration_seconds": 584.9,
   "date_range": {
     "from": "2026-12-01",
     "to": "2026-12-31"
   },
   "total_sources": 93,
   "sources_scraped": 93,
-  "sources_ok": 19,
-  "sources_error": 9,
-  "sources_empty": 65,
-  "total_documents": 89,
+  "sources_ok": 20,
+  "sources_error": 11,
+  "sources_empty": 62,
+  "total_documents": 93,
   "docs_with_pdf": 73,
-  "docs_without_pdf": 16,
+  "docs_without_pdf": 20,
   "source_details": [
     {
       "key": "RHP",
@@ -22,10 +22,28 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 3,
+      "doc_count": 5,
       "docs_with_pdf": 0,
-      "docs_without_pdf": 3,
+      "docs_without_pdf": 5,
       "documents": [
+        {
+          "title": "Atomberg Technologies Limited – RHP",
+          "date": "07 Dec 2026",
+          "date_iso": "2026-12-07",
+          "page_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/atomberg-technologies-limited-rhp_91873.html",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "91873"
+        },
+        {
+          "title": "Oravel Stays Limited - RHP",
+          "date": "06 Dec 2026",
+          "date_iso": "2026-12-06",
+          "page_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oravel-stays-limited-rhp_106105.html",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "106105"
+        },
         {
           "title": "Swara Baby Products Limited - Corrigendum to RHP",
           "date": "04 Dec 2026",
@@ -62,10 +80,19 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 3,
+      "doc_count": 4,
       "docs_with_pdf": 0,
-      "docs_without_pdf": 3,
+      "docs_without_pdf": 4,
       "documents": [
+        {
+          "title": "B.S.Sponge Limited -  Addendum to DRHP",
+          "date": "07 Dec 2026",
+          "date_iso": "2026-12-07",
+          "page_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/b-s-sponge-limited-addendum-to-drhp_106087.html",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "106087"
+        },
         {
           "title": "Razorpay Software Limited – UDRHP-I",
           "date": "03 Dec 2026",
@@ -564,8 +591,8 @@
       "label": "IRDAI_CIRC",
       "category": "",
       "website_url": "",
-      "status": "empty",
-      "error": null,
+      "status": "error",
+      "error": "HTTP Error 504: Gateway Time-out",
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -576,8 +603,8 @@
       "label": "IRDAI_REGS",
       "category": "",
       "website_url": "",
-      "status": "empty",
-      "error": null,
+      "status": "error",
+      "error": "HTTP Error 504: Gateway Time-out",
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -1260,15 +1287,6 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
         },
         {
-          "title": "In the matter of INTERNATIONAL AMUSEMENT LIMITED [C.P. (IB) No. 318(PB)/2026]",
-          "date": "01 Dec 2026",
-          "date_iso": "2026-12-01",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
-          "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
-        },
-        {
           "title": "In the matter of DELIUS PHARMACEUTICALS PRIVATE LIMITED [147(PB)/2026]",
           "date": "01 Dec 2026",
           "date_iso": "2026-12-01",
@@ -1278,7 +1296,7 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
         },
         {
-          "title": "In the matter of BASUTI SALES AND TRADING PRIVATE LIMITED [C.P. (IB)/678/MB/2025]",
+          "title": "In the matter of INTERNATIONAL AMUSEMENT LIMITED [C.P. (IB) No. 318(PB)/2026]",
           "date": "01 Dec 2026",
           "date_iso": "2026-12-01",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
@@ -1288,6 +1306,15 @@
         },
         {
           "title": "In the matter of AVA MERCHANDISING SOLUTIONS PRIVATE LIMITED [CP (IB) No.174/(PB)/2026 AND IA No. 3560 of 2026]",
+          "date": "01 Dec 2026",
+          "date_iso": "2026-12-01",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
+        },
+        {
+          "title": "In the matter of BASUTI SALES AND TRADING PRIVATE LIMITED [C.P. (IB)/678/MB/2025]",
           "date": "01 Dec 2026",
           "date_iso": "2026-12-01",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
@@ -1831,12 +1858,22 @@
       "label": "SEBI_FINAL_OFFER",
       "category": "",
       "website_url": "",
-      "status": "empty",
+      "status": "ok",
       "error": null,
-      "doc_count": 0,
+      "doc_count": 1,
       "docs_with_pdf": 0,
-      "docs_without_pdf": 0,
-      "documents": []
+      "docs_without_pdf": 1,
+      "documents": [
+        {
+          "title": "SWARA BABY PRODUCTS LIMITED - Prospectus",
+          "date": "07 Dec 2026",
+          "date_iso": "2026-12-07",
+          "page_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/swara-baby-products-limited-prospectus_91083.html",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "91083"
+        }
+      ]
     },
     {
       "key": "SEBI_LODR",
