@@ -1,19 +1,19 @@
 {
-  "started_at": "2026-12-07 07:44:21 UTC",
-  "finished_at": "2026-12-07 07:54:06 UTC",
-  "duration_seconds": 584.9,
+  "started_at": "2026-12-08 01:46:22 UTC",
+  "finished_at": "2026-12-08 01:56:13 UTC",
+  "duration_seconds": 591.9,
   "date_range": {
     "from": "2026-12-01",
     "to": "2026-12-31"
   },
   "total_sources": 93,
   "sources_scraped": 93,
-  "sources_ok": 20,
-  "sources_error": 11,
-  "sources_empty": 62,
-  "total_documents": 93,
-  "docs_with_pdf": 73,
-  "docs_without_pdf": 20,
+  "sources_ok": 21,
+  "sources_error": 23,
+  "sources_empty": 49,
+  "total_documents": 110,
+  "docs_with_pdf": 87,
+  "docs_without_pdf": 23,
   "source_details": [
     {
       "key": "RHP",
@@ -80,19 +80,10 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 4,
+      "doc_count": 3,
       "docs_with_pdf": 0,
-      "docs_without_pdf": 4,
+      "docs_without_pdf": 3,
       "documents": [
-        {
-          "title": "B.S.Sponge Limited -  Addendum to DRHP",
-          "date": "07 Dec 2026",
-          "date_iso": "2026-12-07",
-          "page_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/b-s-sponge-limited-addendum-to-drhp_106087.html",
-          "pdf_url": "",
-          "has_pdf": false,
-          "id": "106087"
-        },
         {
           "title": "Razorpay Software Limited – UDRHP-I",
           "date": "03 Dec 2026",
@@ -449,30 +440,20 @@
       "label": "RBI_MD",
       "category": "",
       "website_url": "",
-      "status": "ok",
-      "error": null,
-      "doc_count": 1,
-      "docs_with_pdf": 1,
+      "status": "error",
+      "error": "HTTP Error 418: Unknown Code",
+      "doc_count": 0,
+      "docs_with_pdf": 0,
       "docs_without_pdf": 0,
-      "documents": [
-        {
-          "title": "[Financial Market] Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
-          "date": "04 Dec 2026",
-          "date_iso": "2026-12-04",
-          "page_url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13779",
-          "pdf_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/481MD0412202608B5237576CB42A1B20F7B2EAD66F3F0.PDF",
-          "has_pdf": true,
-          "id": "rbi_md_13779"
-        }
-      ]
+      "documents": []
     },
     {
       "key": "RBI_MC",
       "label": "RBI_MC",
       "category": "",
       "website_url": "",
-      "status": "empty",
-      "error": null,
+      "status": "error",
+      "error": "HTTP Error 418: Unknown Code",
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -483,8 +464,8 @@
       "label": "RBI_MD_COMM",
       "category": "",
       "website_url": "",
-      "status": "empty",
-      "error": null,
+      "status": "error",
+      "error": "HTTP Error 418: Unknown Code",
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -495,8 +476,8 @@
       "label": "RBI_MD_SFB",
       "category": "",
       "website_url": "",
-      "status": "empty",
-      "error": null,
+      "status": "error",
+      "error": "HTTP Error 418: Unknown Code",
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -507,8 +488,8 @@
       "label": "RBI_MD_PAY",
       "category": "",
       "website_url": "",
-      "status": "empty",
-      "error": null,
+      "status": "error",
+      "error": "HTTP Error 418: Unknown Code",
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -519,8 +500,8 @@
       "label": "RBI_MD_LAB",
       "category": "",
       "website_url": "",
-      "status": "empty",
-      "error": null,
+      "status": "error",
+      "error": "HTTP Error 418: Unknown Code",
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -531,8 +512,8 @@
       "label": "RBI_MD_RRB",
       "category": "",
       "website_url": "",
-      "status": "empty",
-      "error": null,
+      "status": "error",
+      "error": "HTTP Error 418: Unknown Code",
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -543,8 +524,8 @@
       "label": "RBI_MD_UCB",
       "category": "",
       "website_url": "",
-      "status": "empty",
-      "error": null,
+      "status": "error",
+      "error": "HTTP Error 418: Unknown Code",
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -555,8 +536,8 @@
       "label": "RBI_MD_RCB",
       "category": "",
       "website_url": "",
-      "status": "empty",
-      "error": null,
+      "status": "error",
+      "error": "HTTP Error 418: Unknown Code",
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -567,8 +548,8 @@
       "label": "RBI_MD_AIFI",
       "category": "",
       "website_url": "",
-      "status": "empty",
-      "error": null,
+      "status": "error",
+      "error": "HTTP Error 418: Unknown Code",
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -579,8 +560,8 @@
       "label": "RBI_MD_NBFC",
       "category": "",
       "website_url": "",
-      "status": "empty",
-      "error": null,
+      "status": "error",
+      "error": "HTTP Error 418: Unknown Code",
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -591,8 +572,8 @@
       "label": "IRDAI_CIRC",
       "category": "",
       "website_url": "",
-      "status": "error",
-      "error": "HTTP Error 504: Gateway Time-out",
+      "status": "empty",
+      "error": null,
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -603,8 +584,8 @@
       "label": "IRDAI_REGS",
       "category": "",
       "website_url": "",
-      "status": "error",
-      "error": "HTTP Error 504: Gateway Time-out",
+      "status": "empty",
+      "error": null,
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -1250,12 +1231,58 @@
       "label": "IBBI_RES",
       "category": "",
       "website_url": "",
-      "status": "empty",
+      "status": "ok",
       "error": null,
-      "doc_count": 0,
-      "docs_with_pdf": 0,
+      "doc_count": 5,
+      "docs_with_pdf": 5,
       "docs_without_pdf": 0,
-      "documents": []
+      "documents": [
+        {
+          "title": "Approval of Resolution Plan - Karanja Terminal & Logistics Private Limited [I.A. 1324 & 1629 of 2026, I.A. (IBC) (Plan)/35(MB)2026 in CP(IB) No. 154/MB/2025]",
+          "date": "04 Dec 2026",
+          "date_iso": "2026-12-04",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Resolution&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Resolution&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_res_nclt_title_Resolution_date__nclt_"
+        },
+        {
+          "title": "Approval of Resolution Plan - Silver-East Infrastructure Private Limited [IA (IBC)(Plan)24.2026 in C.P. (IB)613(MB)2024]",
+          "date": "04 Dec 2026",
+          "date_iso": "2026-12-04",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Resolution&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Resolution&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_res_nclt_title_Resolution_date__nclt_"
+        },
+        {
+          "title": "Approval of Resolution Plan - Future Corporate Resources Private Limited [IA(IBC)(Plan)72(MB)2026 in C.P. (IB) 1113 (MB) 2022]",
+          "date": "04 Dec 2026",
+          "date_iso": "2026-12-04",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Resolution&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Resolution&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_res_nclt_title_Resolution_date__nclt_"
+        },
+        {
+          "title": "Approval of Resolution Plan - ASR Engineering & Projects Limited [IA (IBC)/(Plan)/2/2026 in CP (IBC)/35/7/AMR/2022]",
+          "date": "03 Dec 2026",
+          "date_iso": "2026-12-03",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Resolution&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Resolution&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_res_nclt_title_Resolution_date__nclt_"
+        },
+        {
+          "title": "Approval of Resolution Plan - A N Enterprise Infrastructure Services Private Limited [IA(IBC)(Plan)/75(MB)2026 in C.P. (IB)/221(MB)2025]",
+          "date": "01 Dec 2026",
+          "date_iso": "2026-12-01",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Resolution&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Resolution&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_res_nclt_title_Resolution_date__nclt_"
+        }
+      ]
     },
     {
       "key": "IBBI_ADM",
@@ -1264,10 +1291,28 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 6,
-      "docs_with_pdf": 6,
+      "doc_count": 9,
+      "docs_with_pdf": 9,
       "docs_without_pdf": 0,
       "documents": [
+        {
+          "title": "In the matter of EWYNDOTHA INFRA VENTURES PRIVATE LIMITED [CP(IB)/206/BB/2026]",
+          "date": "04 Dec 2026",
+          "date_iso": "2026-12-04",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
+        },
+        {
+          "title": "In the matter of MAMATA MILK AND MILK PRODUCTS PRIVATE LIMITED [C.P. (IB)/220/MB/2025]",
+          "date": "03 Dec 2026",
+          "date_iso": "2026-12-03",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
+        },
         {
           "title": "In the matter of SATYAM DESIGNERS PRIVATE LIMITED [C.P.(IB)/276(AHM)2026]",
           "date": "03 Dec 2026",
@@ -1287,9 +1332,9 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
         },
         {
-          "title": "In the matter of DELIUS PHARMACEUTICALS PRIVATE LIMITED [147(PB)/2026]",
-          "date": "01 Dec 2026",
-          "date_iso": "2026-12-01",
+          "title": "In the matter of ASTER PRIVATE LIMITED [IA(IBC)/1701/2026]",
+          "date": "02 Dec 2026",
+          "date_iso": "2026-12-02",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
           "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
           "has_pdf": true,
@@ -1305,7 +1350,7 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
         },
         {
-          "title": "In the matter of AVA MERCHANDISING SOLUTIONS PRIVATE LIMITED [CP (IB) No.174/(PB)/2026 AND IA No. 3560 of 2026]",
+          "title": "In the matter of DELIUS PHARMACEUTICALS PRIVATE LIMITED [147(PB)/2026]",
           "date": "01 Dec 2026",
           "date_iso": "2026-12-01",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
@@ -1315,6 +1360,15 @@
         },
         {
           "title": "In the matter of BASUTI SALES AND TRADING PRIVATE LIMITED [C.P. (IB)/678/MB/2025]",
+          "date": "01 Dec 2026",
+          "date_iso": "2026-12-01",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
+        },
+        {
+          "title": "In the matter of AVA MERCHANDISING SOLUTIONS PRIVATE LIMITED [CP (IB) No.174/(PB)/2026 AND IA No. 3560 of 2026]",
           "date": "01 Dec 2026",
           "date_iso": "2026-12-01",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
@@ -1331,17 +1385,53 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 9,
-      "docs_with_pdf": 4,
-      "docs_without_pdf": 5,
+      "doc_count": 14,
+      "docs_with_pdf": 6,
+      "docs_without_pdf": 8,
       "documents": [
+        {
+          "title": "[M.12500] TCL ELECTRONICS / SONY (HOME ENTERTAINMENT BUSINESS)",
+          "date": "07 Dec 2026",
+          "date_iso": "2026-12-07",
+          "page_url": "https://competition-cases.ec.europa.eu/cases/M.12500",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "eu_m_M_12500"
+        },
+        {
+          "title": "[M.12701] KOCH / CHEYNE WALK TRUST / GETTY IMAGES",
+          "date": "07 Dec 2026",
+          "date_iso": "2026-12-07",
+          "page_url": "https://competition-cases.ec.europa.eu/cases/M.12701",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "eu_m_M_12701"
+        },
+        {
+          "title": "[M.12679] DSBV / OCTOPUS ENERGY / RISE JV",
+          "date": "07 Dec 2026",
+          "date_iso": "2026-12-07",
+          "page_url": "https://competition-cases.ec.europa.eu/cases/M.12679",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "eu_m_M_12679"
+        },
+        {
+          "title": "[M.12615] IIF / IDEX GROUP",
+          "date": "07 Dec 2026",
+          "date_iso": "2026-12-07",
+          "page_url": "https://competition-cases.ec.europa.eu/cases/M.12615",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "eu_m_M_12615"
+        },
         {
           "title": "[M.12609] CERTARES / FS INTERNATIONAL / TRENITALIA FRANCE",
           "date": "04 Dec 2026",
           "date_iso": "2026-12-04",
           "page_url": "https://competition-cases.ec.europa.eu/cases/M.12609",
-          "pdf_url": "",
-          "has_pdf": false,
+          "pdf_url": "https://ec.europa.eu/competition/mergers/cases1/202650/M_12609_69.pdf",
+          "has_pdf": true,
           "id": "eu_m_M_12609"
         },
         {
@@ -1352,6 +1442,15 @@
           "pdf_url": "",
           "has_pdf": false,
           "id": "eu_m_M_12470"
+        },
+        {
+          "title": "[M.12588] IGNIS P2X / ACCIONA DATA CENTERS / ACCIONA DESARROLLOS Y PROYECTOS RENOVABLES / IGNIS DATA EPTA AND ESTRIBO SOLAR",
+          "date": "03 Dec 2026",
+          "date_iso": "2026-12-03",
+          "page_url": "https://competition-cases.ec.europa.eu/cases/M.12588",
+          "pdf_url": "https://ec.europa.eu/competition/mergers/cases1/202650/M_12588_82.pdf",
+          "has_pdf": true,
+          "id": "eu_m_M_12588"
         },
         {
           "title": "[M.12680] TONLY / YANFENG INTERNATIONAL / JV",
@@ -1507,12 +1606,22 @@
       "label": "ADGM_ORDERS",
       "category": "",
       "website_url": "",
-      "status": "empty",
+      "status": "ok",
       "error": null,
-      "doc_count": 0,
-      "docs_with_pdf": 0,
+      "doc_count": 1,
+      "docs_with_pdf": 1,
       "docs_without_pdf": 0,
-      "documents": []
+      "documents": [
+        {
+          "title": "ADGMCFI-2026-452 — Ankiti Uday Bose v. INC42 Plus Media Private Limited & Nikhil Subramaniam",
+          "date": "01 Dec 2026",
+          "date_iso": "2026-12-01",
+          "page_url": "https://www.adgm.com/adgm-courts/judgments",
+          "pdf_url": "https://assets.adgm.com/download/assets/Judgment+of+Justice+Kenneth+Hayne+AC+%5B2026%5D+ADGMCFI0032/176545c0f23811f1bc29a66126e3afc8",
+          "has_pdf": true,
+          "id": "adgm_ADGMCFI-2026-452"
+        }
+      ]
     },
     {
       "key": "DIFC_CA_ORDERS",
@@ -1637,10 +1746,19 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 4,
-      "docs_with_pdf": 4,
+      "doc_count": 5,
+      "docs_with_pdf": 5,
       "docs_without_pdf": 0,
       "documents": [
+        {
+          "title": "Mr N Mendy v Motorola Solutions UK Ltd and others: [2026] EAT 181",
+          "date": "07 Dec 2026",
+          "date_iso": "2026-12-07",
+          "page_url": "https://www.gov.uk/employment-appeal-tribunal-decisions/mr-n-mendy-v-motorola-solutions-uk-ltd-and-others-2026-eat-181",
+          "pdf_url": "https://assets.publishing.service.gov.uk/media/6b1698f4b04836b2d1124000/Mr_N_Mendy_v_Motorola_Solutions_UK_Ltd_and_others__2026__EAT_181.pdf",
+          "has_pdf": true,
+          "id": "govuk_-n-mendy-v-motorola-solutions-uk-ltd-and-others-2026-eat-181"
+        },
         {
           "title": "Mr M Ilsley v Swisco Ltd: [2026] EAT 191",
           "date": "04 Dec 2026",
@@ -1739,12 +1857,49 @@
       "label": "UK_TAX_CHANCERY",
       "category": "",
       "website_url": "",
-      "status": "empty",
+      "status": "ok",
       "error": null,
-      "doc_count": 0,
-      "docs_with_pdf": 0,
+      "doc_count": 4,
+      "docs_with_pdf": 4,
       "docs_without_pdf": 0,
-      "documents": []
+      "documents": [
+        {
+          "title": "TRANSPORTS TRESSERRAS SA  v THE COMMISSIONERS FOR HIS MAJESTY’S REVENUE AND CUSTOMS [2026] UKUT 00488 (TCC)",
+          "date": "04 Dec 2026",
+          "date_iso": "2026-12-04",
+          "page_url": "https://www.gov.uk/tax-and-chancery-tribunal-decisions/transports-tresserras-sa-v-the-commissioners-for-his-majestys-revenue-and-customs-2026-ukut-00488-tcc",
+          "pdf_url": "https://assets.publishing.service.gov.uk/media/6b169000b04836b2d1123fef/Transports_Tresserras_SA_v_HMRC_Decision.pdf",
+          "has_pdf": true,
+          "id": "govuk_ers-for-his-majestys-revenue-and-customs-2026-ukut-00488-tcc"
+        },
+        {
+          "title": "Paul Henley v  THE COMMISSIONERS FOR  HIS MAJESTY’S REVENUE AND CUSTOMS [2026] UKUT 00485 (TCC)",
+          "date": "04 Dec 2026",
+          "date_iso": "2026-12-04",
+          "page_url": "https://www.gov.uk/tax-and-chancery-tribunal-decisions/paul-henley-v-the-commissioners-for-his-majestys-revenue-and-customs-2026-ukut-00485-tcc",
+          "pdf_url": "https://assets.publishing.service.gov.uk/media/6b1674262554ec7bae0447d3/PCO_Decison_Henley_v_HMRC_.pdf",
+          "has_pdf": true,
+          "id": "govuk_ers-for-his-majestys-revenue-and-customs-2026-ukut-00485-tcc"
+        },
+        {
+          "title": "KINROSS ESTATE COMPANY v THE COMMISSIONERS FOR  HIS MAJESTY’S REVENUE AND CUSTOMS  [2026] UKUT 00486 (TCC)",
+          "date": "04 Dec 2026",
+          "date_iso": "2026-12-04",
+          "page_url": "https://www.gov.uk/tax-and-chancery-tribunal-decisions/kinross-estate-company-v-the-commissioners-for-his-majestys-revenue-and-customs-2026-ukut-00486-tcc",
+          "pdf_url": "https://assets.publishing.service.gov.uk/media/6b167563aff8a57535c69836/Kinross_Estates_v_HMRC_Final_Deision.pdf",
+          "has_pdf": true,
+          "id": "govuk_ers-for-his-majestys-revenue-and-customs-2026-ukut-00486-tcc"
+        },
+        {
+          "title": "Liugong Machinery (UK) Limited v Trade Remedies Authority [2026] UKUT 00487 (TCC)",
+          "date": "03 Dec 2026",
+          "date_iso": "2026-12-03",
+          "page_url": "https://www.gov.uk/tax-and-chancery-tribunal-decisions/liugong-machinery-uk-limited-v-trade-remedies-authority-2026-ukut-00487-tcc",
+          "pdf_url": "https://assets.publishing.service.gov.uk/media/6b16ab4fb04836b2d1124013/Liugong_Machinery__UK__Limited_v_Trade_Remedies_Authority.pdf",
+          "has_pdf": true,
+          "id": "govuk_ry-uk-limited-v-trade-remedies-authority-2026-ukut-00487-tcc"
+        }
+      ]
     },
     {
       "key": "UK_TAX_FTT",
@@ -1753,10 +1908,19 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 5,
-      "docs_with_pdf": 5,
+      "doc_count": 6,
+      "docs_with_pdf": 6,
       "docs_without_pdf": 0,
       "documents": [
+        {
+          "title": "Troy Homes Limited v The Commissioners for HMRC",
+          "date": "04 Dec 2026",
+          "date_iso": "2026-12-04",
+          "page_url": "https://caselaw.nationalarchives.gov.uk/ukftt/tc/2026/1644",
+          "pdf_url": "https://assets.caselaw.nationalarchives.gov.uk/d-ab26b5b3-4209-4c02-88f4-100d80e05abd/d-ab26b5b3-4209-4c02-88f4-100d80e05abd.pdf",
+          "has_pdf": true,
+          "id": "na_1644"
+        },
         {
           "title": "Akpoveya Aghoghogbe v The Commissioners for HMRC",
           "date": "01 Dec 2026",
@@ -1860,9 +2024,9 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 1,
+      "doc_count": 2,
       "docs_with_pdf": 0,
-      "docs_without_pdf": 1,
+      "docs_without_pdf": 2,
       "documents": [
         {
           "title": "SWARA BABY PRODUCTS LIMITED - Prospectus",
@@ -1872,6 +2036,15 @@
           "pdf_url": "",
           "has_pdf": false,
           "id": "91083"
+        },
+        {
+          "title": "Monomark Engineering (India) Limited - Prospectus",
+          "date": "05 Dec 2026",
+          "date_iso": "2026-12-05",
+          "page_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/monomark-engineering-india-limited-prospectus_80149.html",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "80149"
         }
       ]
     },
@@ -1938,8 +2111,8 @@
       "label": "RBI_FEMA_DIR",
       "category": "",
       "website_url": "",
-      "status": "empty",
-      "error": null,
+      "status": "error",
+      "error": "HTTP Error 418: Unknown Code",
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -1950,8 +2123,8 @@
       "label": "RBI_FEMA_CIRC",
       "category": "",
       "website_url": "",
-      "status": "empty",
-      "error": null,
+      "status": "error",
+      "error": "HTTP Error 418: Unknown Code",
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -1962,31 +2135,12 @@
       "label": "RBI_FEMA_NOTIF",
       "category": "",
       "website_url": "",
-      "status": "ok",
-      "error": null,
-      "doc_count": 2,
-      "docs_with_pdf": 2,
+      "status": "error",
+      "error": "HTTP Error 418: Unknown Code",
+      "doc_count": 0,
+      "docs_with_pdf": 0,
       "docs_without_pdf": 0,
-      "documents": [
-        {
-          "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
-          "date": "04 Dec 2026",
-          "date_iso": "2026-12-04",
-          "page_url": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=13778&fn=5&Mode=0",
-          "pdf_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT325D84D5ADBC17A44FFB0615FF4731BD2DF.PDF",
-          "has_pdf": true,
-          "id": "rbi_fema_13778"
-        },
-        {
-          "title": "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment",
-          "date": "03 Dec 2026",
-          "date_iso": "2026-12-03",
-          "page_url": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=13773&fn=5&Mode=0",
-          "pdf_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI320F5687EE410C14F3192976DA802643D45.PDF",
-          "has_pdf": true,
-          "id": "rbi_fema_13773"
-        }
-      ]
+      "documents": []
     }
   ],
   "partial_scrape": false
