@@ -1,19 +1,19 @@
 {
-  "started_at": "2026-12-08 18:02:38 UTC",
-  "finished_at": "2026-12-08 18:12:27 UTC",
-  "duration_seconds": 589.0,
+  "started_at": "2026-12-09 10:58:12 UTC",
+  "finished_at": "2026-12-09 11:08:12 UTC",
+  "duration_seconds": 600.5,
   "date_range": {
     "from": "2026-12-01",
     "to": "2026-12-31"
   },
   "total_sources": 93,
   "sources_scraped": 93,
-  "sources_ok": 25,
+  "sources_ok": 26,
   "sources_error": 9,
-  "sources_empty": 59,
-  "total_documents": 135,
-  "docs_with_pdf": 108,
-  "docs_without_pdf": 27,
+  "sources_empty": 58,
+  "total_documents": 142,
+  "docs_with_pdf": 109,
+  "docs_without_pdf": 33,
   "source_details": [
     {
       "key": "RHP",
@@ -89,10 +89,19 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 3,
+      "doc_count": 4,
       "docs_with_pdf": 0,
-      "docs_without_pdf": 3,
+      "docs_without_pdf": 4,
       "documents": [
+        {
+          "title": "PhonePe Limited - Addendum cum Corrigendum to the UDRHP- I",
+          "date": "08 Dec 2026",
+          "date_iso": "2026-12-08",
+          "page_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/phonepe-limited-addendum-cum-corrigendum-to-the-udrhp-i_106151.html",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "106151"
+        },
         {
           "title": "Razorpay Software Limited – UDRHP-I",
           "date": "03 Dec 2026",
@@ -127,12 +136,22 @@
       "label": "RIGHTS_LOF",
       "category": "",
       "website_url": "",
-      "status": "empty",
+      "status": "ok",
       "error": null,
-      "doc_count": 0,
+      "doc_count": 1,
       "docs_with_pdf": 0,
-      "docs_without_pdf": 0,
-      "documents": []
+      "docs_without_pdf": 1,
+      "documents": [
+        {
+          "title": "Womancart Limited -  Letter of Offer",
+          "date": "09 Dec 2026",
+          "date_iso": "2026-12-09",
+          "page_url": "https://www.sebi.gov.in/filings/rights-issues/dec-2026/womancart-limited-letter-of-offer_106162.html",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "106162"
+        }
+      ]
     },
     {
       "key": "INVIT_RI_FINAL",
@@ -1135,22 +1154,22 @@
           "id": "hr_reat_H-REAT-343-2024_0"
         },
         {
-          "title": "H-REAT-549-2026 — M/s MRG Infrabuild Pvt. Ltd. (Now known as M/s MRG Infrabuild LLP) vs MONIKA",
-          "date": "02 Dec 2026",
-          "date_iso": "2026-12-02",
-          "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
-          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI0MDg0",
-          "has_pdf": true,
-          "id": "hr_reat_H-REAT-549-2026_1"
-        },
-        {
           "title": "H-REAT-535-2026 — M/s MRG Infrabuild Pvt. Ltd. (Now known as M/s MRG Infrabuild LLP) vs MANJULA SHARAN",
           "date": "02 Dec 2026",
           "date_iso": "2026-12-02",
           "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
           "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI0MDgy",
           "has_pdf": true,
-          "id": "hr_reat_H-REAT-535-2026_2"
+          "id": "hr_reat_H-REAT-535-2026_1"
+        },
+        {
+          "title": "H-REAT-549-2026 — M/s MRG Infrabuild Pvt. Ltd. (Now known as M/s MRG Infrabuild LLP) vs MONIKA",
+          "date": "02 Dec 2026",
+          "date_iso": "2026-12-02",
+          "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
+          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI0MDg0",
+          "has_pdf": true,
+          "id": "hr_reat_H-REAT-549-2026_2"
         },
         {
           "title": "H-REAT-540-2026 — M/s MRG Infrabuild Pvt. Ltd. (Now known as M/s MRG Infrabuild LLP) vs GIRISH CHANDRA KANDPAL",
@@ -1378,15 +1397,6 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
         },
         {
-          "title": "In the matter of ASTER PRIVATE LIMITED [IA(IBC)/1701/2026]",
-          "date": "02 Dec 2026",
-          "date_iso": "2026-12-02",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
-          "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
-        },
-        {
           "title": "In the matter of ARUNIMA CONSTRUCTIONS PRIVATE LIMITED [C.P. (IB)/124/ALD/2025]",
           "date": "02 Dec 2026",
           "date_iso": "2026-12-02",
@@ -1396,7 +1406,16 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
         },
         {
-          "title": "In the matter of INTERNATIONAL AMUSEMENT LIMITED [C.P. (IB) No. 318(PB)/2026]",
+          "title": "In the matter of ASTER PRIVATE LIMITED [IA(IBC)/1701/2026]",
+          "date": "02 Dec 2026",
+          "date_iso": "2026-12-02",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
+        },
+        {
+          "title": "In the matter of DELIUS PHARMACEUTICALS PRIVATE LIMITED [147(PB)/2026]",
           "date": "01 Dec 2026",
           "date_iso": "2026-12-01",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
@@ -1405,7 +1424,7 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
         },
         {
-          "title": "In the matter of DELIUS PHARMACEUTICALS PRIVATE LIMITED [147(PB)/2026]",
+          "title": "In the matter of INTERNATIONAL AMUSEMENT LIMITED [C.P. (IB) No. 318(PB)/2026]",
           "date": "01 Dec 2026",
           "date_iso": "2026-12-01",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
@@ -1440,18 +1459,27 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 14,
+      "doc_count": 16,
       "docs_with_pdf": 7,
-      "docs_without_pdf": 7,
+      "docs_without_pdf": 9,
       "documents": [
         {
-          "title": "[M.12500] TCL ELECTRONICS / SONY (HOME ENTERTAINMENT BUSINESS)",
-          "date": "07 Dec 2026",
-          "date_iso": "2026-12-07",
-          "page_url": "https://competition-cases.ec.europa.eu/cases/M.12500",
+          "title": "[M.12706] DOUBLE HELIX / PLATINUM COMPASS / CONSTELLATION JV",
+          "date": "08 Dec 2026",
+          "date_iso": "2026-12-08",
+          "page_url": "https://competition-cases.ec.europa.eu/cases/M.12706",
           "pdf_url": "",
           "has_pdf": false,
-          "id": "eu_m_M_12500"
+          "id": "eu_m_M_12706"
+        },
+        {
+          "title": "[M.12577] VAR ENERGI / BLUENORD",
+          "date": "08 Dec 2026",
+          "date_iso": "2026-12-08",
+          "page_url": "https://competition-cases.ec.europa.eu/cases/M.12577",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "eu_m_M_12577"
         },
         {
           "title": "[M.12701] KOCH / CHEYNE WALK TRUST / GETTY IMAGES",
@@ -1479,6 +1507,15 @@
           "pdf_url": "",
           "has_pdf": false,
           "id": "eu_m_M_12615"
+        },
+        {
+          "title": "[M.12500] TCL ELECTRONICS / SONY (HOME ENTERTAINMENT BUSINESS)",
+          "date": "07 Dec 2026",
+          "date_iso": "2026-12-07",
+          "page_url": "https://competition-cases.ec.europa.eu/cases/M.12500",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "eu_m_M_12500"
         },
         {
           "title": "[M.12609] CERTARES / FS INTERNATIONAL / TRENITALIA FRANCE",
@@ -1606,8 +1643,8 @@
         },
         {
           "title": "[DMA.100032] Microsoft - cloud computing services",
-          "date": "08 Dec 2026",
-          "date_iso": "2026-12-08",
+          "date": "07 Dec 2026",
+          "date_iso": "2026-12-07",
           "page_url": "https://competition-cases.ec.europa.eu/cases/DMA.100032",
           "pdf_url": "https://ec.europa.eu/competition/digital_markets_act/cases/202550/DMA_100032_168.pdf",
           "has_pdf": true,
@@ -1627,15 +1664,6 @@
       "docs_without_pdf": 2,
       "documents": [
         {
-          "title": "[FS.100413] CVC / DIF",
-          "date": "08 Dec 2026",
-          "date_iso": "2026-12-08",
-          "page_url": "https://competition-cases.ec.europa.eu/cases/FS.100413",
-          "pdf_url": "",
-          "has_pdf": false,
-          "id": "eu_instru_FS_100413"
-        },
-        {
           "title": "[FS.100412] KKR / BRIDGEPOINT / DCC ENERGY",
           "date": "08 Dec 2026",
           "date_iso": "2026-12-08",
@@ -1643,6 +1671,15 @@
           "pdf_url": "",
           "has_pdf": false,
           "id": "eu_instru_FS_100412"
+        },
+        {
+          "title": "[FS.100413] CVC / DIF",
+          "date": "08 Dec 2026",
+          "date_iso": "2026-12-08",
+          "page_url": "https://competition-cases.ec.europa.eu/cases/FS.100413",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "eu_instru_FS_100413"
         }
       ]
     },
@@ -2019,8 +2056,8 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 14,
-      "docs_with_pdf": 14,
+      "doc_count": 15,
+      "docs_with_pdf": 15,
       "docs_without_pdf": 0,
       "documents": [
         {
@@ -2105,6 +2142,15 @@
           "id": "na_1650"
         },
         {
+          "title": "Edward Stout v The Commissioners for HMRC",
+          "date": "02 Dec 2026",
+          "date_iso": "2026-12-02",
+          "page_url": "https://caselaw.nationalarchives.gov.uk/ukftt/tc/2026/1658",
+          "pdf_url": "https://assets.caselaw.nationalarchives.gov.uk/d-2b5321ec-58c2-452d-952f-e20f63df78f6/d-2b5321ec-58c2-452d-952f-e20f63df78f6.pdf",
+          "has_pdf": true,
+          "id": "na_1658"
+        },
+        {
           "title": "Akpoveya Aghoghogbe v The Commissioners for HMRC",
           "date": "01 Dec 2026",
           "date_iso": "2026-12-01",
@@ -2158,10 +2204,19 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 4,
+      "doc_count": 5,
       "docs_with_pdf": 0,
-      "docs_without_pdf": 4,
+      "docs_without_pdf": 5,
       "documents": [
+        {
+          "title": "Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission",
+          "date": "09 Dec 2026",
+          "date_iso": "2026-12-09",
+          "page_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/extension-of-timelines-for-compliance-with-the-implementation-of-separate-business-unit-and-the-revised-half-yearly-report-submission-_106170.html",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "106170"
+        },
         {
           "title": "Review of Framework related to exit offer in case of change in sponsor for REITs​",
           "date": "03 Dec 2026",
@@ -2207,10 +2262,19 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 4,
+      "doc_count": 5,
       "docs_with_pdf": 0,
-      "docs_without_pdf": 4,
+      "docs_without_pdf": 5,
       "documents": [
+        {
+          "title": "Integris Medtech Limited- Prospectus",
+          "date": "09 Dec 2026",
+          "date_iso": "2026-12-09",
+          "page_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/integris-medtech-limited-prospectus_106166.html",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "106166"
+        },
         {
           "title": "Encube Ethicals Limited– Prospectus",
           "date": "07 Dec 2026",
