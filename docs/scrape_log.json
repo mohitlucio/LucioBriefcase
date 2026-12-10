@@ -1,19 +1,19 @@
 {
-  "started_at": "2026-12-09 10:58:12 UTC",
-  "finished_at": "2026-12-09 11:08:12 UTC",
-  "duration_seconds": 600.5,
+  "started_at": "2026-12-10 22:21:17 UTC",
+  "finished_at": "2026-12-10 22:31:48 UTC",
+  "duration_seconds": 630.3,
   "date_range": {
     "from": "2026-12-01",
     "to": "2026-12-31"
   },
   "total_sources": 93,
   "sources_scraped": 93,
-  "sources_ok": 26,
-  "sources_error": 9,
-  "sources_empty": 58,
-  "total_documents": 142,
-  "docs_with_pdf": 109,
-  "docs_without_pdf": 33,
+  "sources_ok": 28,
+  "sources_error": 23,
+  "sources_empty": 42,
+  "total_documents": 169,
+  "docs_with_pdf": 139,
+  "docs_without_pdf": 30,
   "source_details": [
     {
       "key": "RHP",
@@ -276,12 +276,31 @@
       "label": "SEBI_CONSULT",
       "category": "",
       "website_url": "",
-      "status": "empty",
+      "status": "ok",
       "error": null,
-      "doc_count": 0,
+      "doc_count": 2,
       "docs_with_pdf": 0,
-      "docs_without_pdf": 0,
-      "documents": []
+      "docs_without_pdf": 2,
+      "documents": [
+        {
+          "title": "Consultation Paper on Review of Financial Disincentives w.r.t Error Account Transactions",
+          "date": "10 Dec 2026",
+          "date_iso": "2026-12-10",
+          "page_url": "https://www.sebi.gov.in/reports-and-statistics/reports/dec-2026/consultation-paper-on-review-of-financial-disincentives-w-r-t-error-account-transactions_106208.html",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "106208"
+        },
+        {
+          "title": "Consultation Paper on Review of the Regulatory Framework for ESG Rating Providers",
+          "date": "10 Dec 2026",
+          "date_iso": "2026-12-10",
+          "page_url": "https://www.sebi.gov.in/reports-and-statistics/reports/dec-2026/consultation-paper-on-review-of-the-regulatory-framework-for-esg-rating-providers_106200.html",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "106200"
+        }
+      ]
     },
     {
       "key": "BSE_PLACEMENT",
@@ -312,8 +331,8 @@
       "label": "CCI_FORM1",
       "category": "",
       "website_url": "",
-      "status": "empty",
-      "error": null,
+      "status": "error",
+      "error": "The read operation timed out",
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -324,8 +343,8 @@
       "label": "CCI_FORM2",
       "category": "",
       "website_url": "",
-      "status": "empty",
-      "error": null,
+      "status": "error",
+      "error": "The read operation timed out",
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -336,8 +355,8 @@
       "label": "CCI_FORM3",
       "category": "",
       "website_url": "",
-      "status": "empty",
-      "error": null,
+      "status": "error",
+      "error": "The read operation timed out",
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -348,8 +367,8 @@
       "label": "CCI_GUN_JUMPING",
       "category": "",
       "website_url": "",
-      "status": "empty",
-      "error": null,
+      "status": "error",
+      "error": "The read operation timed out",
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -360,8 +379,8 @@
       "label": "CCI_APPROVED_MOD",
       "category": "",
       "website_url": "",
-      "status": "empty",
-      "error": null,
+      "status": "error",
+      "error": "The read operation timed out",
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -372,8 +391,8 @@
       "label": "CCI_ANTI_S26_1",
       "category": "",
       "website_url": "",
-      "status": "empty",
-      "error": null,
+      "status": "error",
+      "error": "The read operation timed out",
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -384,8 +403,8 @@
       "label": "CCI_ANTI_S26_2",
       "category": "",
       "website_url": "",
-      "status": "empty",
-      "error": null,
+      "status": "error",
+      "error": "The read operation timed out",
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -396,8 +415,8 @@
       "label": "CCI_ANTI_S26_6",
       "category": "",
       "website_url": "",
-      "status": "empty",
-      "error": null,
+      "status": "error",
+      "error": "The read operation timed out",
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -408,8 +427,8 @@
       "label": "CCI_ANTI_S26_7",
       "category": "",
       "website_url": "",
-      "status": "empty",
-      "error": null,
+      "status": "error",
+      "error": "The read operation timed out",
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -420,8 +439,8 @@
       "label": "CCI_ANTI_S27",
       "category": "",
       "website_url": "",
-      "status": "empty",
-      "error": null,
+      "status": "error",
+      "error": "The read operation timed out",
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -432,8 +451,8 @@
       "label": "CCI_ANTI_S33",
       "category": "",
       "website_url": "",
-      "status": "empty",
-      "error": null,
+      "status": "error",
+      "error": "The read operation timed out",
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -444,8 +463,8 @@
       "label": "CCI_ANTI_OTHER",
       "category": "",
       "website_url": "",
-      "status": "empty",
-      "error": null,
+      "status": "error",
+      "error": "The read operation timed out",
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -456,8 +475,8 @@
       "label": "CCI_GREEN",
       "category": "",
       "website_url": "",
-      "status": "empty",
-      "error": null,
+      "status": "error",
+      "error": "The read operation timed out",
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
@@ -1154,22 +1173,22 @@
           "id": "hr_reat_H-REAT-343-2024_0"
         },
         {
-          "title": "H-REAT-535-2026 — M/s MRG Infrabuild Pvt. Ltd. (Now known as M/s MRG Infrabuild LLP) vs MANJULA SHARAN",
-          "date": "02 Dec 2026",
-          "date_iso": "2026-12-02",
-          "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
-          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI0MDgy",
-          "has_pdf": true,
-          "id": "hr_reat_H-REAT-535-2026_1"
-        },
-        {
           "title": "H-REAT-549-2026 — M/s MRG Infrabuild Pvt. Ltd. (Now known as M/s MRG Infrabuild LLP) vs MONIKA",
           "date": "02 Dec 2026",
           "date_iso": "2026-12-02",
           "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
           "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI0MDg0",
           "has_pdf": true,
-          "id": "hr_reat_H-REAT-549-2026_2"
+          "id": "hr_reat_H-REAT-549-2026_1"
+        },
+        {
+          "title": "H-REAT-535-2026 — M/s MRG Infrabuild Pvt. Ltd. (Now known as M/s MRG Infrabuild LLP) vs MANJULA SHARAN",
+          "date": "02 Dec 2026",
+          "date_iso": "2026-12-02",
+          "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
+          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI0MDgy",
+          "has_pdf": true,
+          "id": "hr_reat_H-REAT-535-2026_2"
         },
         {
           "title": "H-REAT-540-2026 — M/s MRG Infrabuild Pvt. Ltd. (Now known as M/s MRG Infrabuild LLP) vs GIRISH CHANDRA KANDPAL",
@@ -1217,12 +1236,22 @@
       "label": "TRAI_DIR",
       "category": "",
       "website_url": "",
-      "status": "empty",
+      "status": "ok",
       "error": null,
-      "doc_count": 0,
-      "docs_with_pdf": 0,
+      "doc_count": 1,
+      "docs_with_pdf": 1,
       "docs_without_pdf": 0,
-      "documents": []
+      "documents": [
+        {
+          "title": "Direction regarding providing real time access to the Authority to various databases.",
+          "date": "10 Dec 2026",
+          "date_iso": "2026-12-10",
+          "page_url": "https://www.trai.gov.in/release-publication/directions",
+          "pdf_url": "https://www.trai.gov.in/sites/default/files/2026-12/Direction_10122026.pdf",
+          "has_pdf": true,
+          "id": "trai_dir_direction_regarding_providing_real_time__2026-12-10"
+        }
+      ]
     },
     {
       "key": "TRAI_REG",
@@ -1289,10 +1318,19 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 5,
-      "docs_with_pdf": 5,
+      "doc_count": 6,
+      "docs_with_pdf": 6,
       "docs_without_pdf": 0,
       "documents": [
+        {
+          "title": "Approval of Resolution Plan - Shirpur Gold Refinery Limited [IA (IBC) (Plan) No. 5 of 2026 in CP (IB) 250 of 2022]",
+          "date": "07 Dec 2026",
+          "date_iso": "2026-12-07",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Resolution&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Resolution&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_res_nclt_title_Resolution_date__nclt_"
+        },
         {
           "title": "Approval of Resolution Plan - Karanja Terminal & Logistics Private Limited [I.A. 1324 & 1629 of 2026, I.A. (IBC) (Plan)/35(MB)2026 in CP(IB) No. 154/MB/2025]",
           "date": "04 Dec 2026",
@@ -1347,10 +1385,64 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 11,
-      "docs_with_pdf": 11,
+      "doc_count": 20,
+      "docs_with_pdf": 20,
       "docs_without_pdf": 0,
       "documents": [
+        {
+          "title": "In the matter of BUDDING MERCANTILE COMPANY PRIVATE LIMITED [CP (IB)/1021/MB/2023]",
+          "date": "09 Dec 2026",
+          "date_iso": "2026-12-09",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
+        },
+        {
+          "title": "In the matter of ASAHI INFRASTRUCTURE AND PROJECTS LIMITED [C.P. (IB)/1030/MB/2025]",
+          "date": "08 Dec 2026",
+          "date_iso": "2026-12-08",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
+        },
+        {
+          "title": "In the matter of MAHALA COKE PRODUCTS PRIVATE LIMITED [CP/25/2025]",
+          "date": "07 Dec 2026",
+          "date_iso": "2026-12-07",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
+        },
+        {
+          "title": "In the matter of ASIA COKE PRIVATE LIMITED [CP/98/2025]",
+          "date": "07 Dec 2026",
+          "date_iso": "2026-12-07",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
+        },
+        {
+          "title": "In the matter of ADITYA COKE PRIVATE LIMITED [CP/268/2025]",
+          "date": "07 Dec 2026",
+          "date_iso": "2026-12-07",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
+        },
+        {
+          "title": "In the matter of WELLMAN COKE INDIA LIMITED [CP/144/2025]",
+          "date": "07 Dec 2026",
+          "date_iso": "2026-12-07",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
+        },
         {
           "title": "In the matter of Haldia Coke & Chemicals Pvt. Ltd. [CP(IB)/136(CHE)2023]",
           "date": "07 Dec 2026",
@@ -1361,7 +1453,25 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
         },
         {
-          "title": "In the matter of Ewyndotha Infra Ventures Private Limited [CP(IB) No. 206/BB/2026]",
+          "title": "In the matter of PODDAR HOUSING AND DEVELOPMENT LIMITED [CP (IB) No. 28/MB/2026]",
+          "date": "07 Dec 2026",
+          "date_iso": "2026-12-07",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
+        },
+        {
+          "title": "In the matter of HALDIA COKE AND CHEMICALS PRIVATE LIMITED [CP/136/2023]",
+          "date": "07 Dec 2026",
+          "date_iso": "2026-12-07",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
+        },
+        {
+          "title": "In the matter of EWYNDOTHA INFRA VENTURES PRIVATE LIMITED [CP(IB)/206/BB/2026]",
           "date": "04 Dec 2026",
           "date_iso": "2026-12-04",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
@@ -1370,7 +1480,7 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
         },
         {
-          "title": "In the matter of EWYNDOTHA INFRA VENTURES PRIVATE LIMITED [CP(IB)/206/BB/2026]",
+          "title": "In the matter of Ewyndotha Infra Ventures Private Limited [CP(IB) No. 206/BB/2026]",
           "date": "04 Dec 2026",
           "date_iso": "2026-12-04",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
@@ -1415,18 +1525,9 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
         },
         {
-          "title": "In the matter of DELIUS PHARMACEUTICALS PRIVATE LIMITED [147(PB)/2026]",
-          "date": "01 Dec 2026",
-          "date_iso": "2026-12-01",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
-          "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
-        },
-        {
-          "title": "In the matter of INTERNATIONAL AMUSEMENT LIMITED [C.P. (IB) No. 318(PB)/2026]",
-          "date": "01 Dec 2026",
-          "date_iso": "2026-12-01",
+          "title": "In the matter of IMPACT THERAPEUTICS LIMITED [CP(IB) No. 806 (MB) 2025]",
+          "date": "02 Dec 2026",
+          "date_iso": "2026-12-02",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
           "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
           "has_pdf": true,
@@ -1449,6 +1550,24 @@
           "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
           "has_pdf": true,
           "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
+        },
+        {
+          "title": "In the matter of INTERNATIONAL AMUSEMENT LIMITED [C.P. (IB) No. 318(PB)/2026]",
+          "date": "01 Dec 2026",
+          "date_iso": "2026-12-01",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
+        },
+        {
+          "title": "In the matter of DELIUS PHARMACEUTICALS PRIVATE LIMITED [147(PB)/2026]",
+          "date": "01 Dec 2026",
+          "date_iso": "2026-12-01",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
         }
       ]
     },
@@ -1459,27 +1578,72 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 16,
-      "docs_with_pdf": 7,
-      "docs_without_pdf": 9,
+      "doc_count": 20,
+      "docs_with_pdf": 16,
+      "docs_without_pdf": 4,
       "documents": [
+        {
+          "title": "[M.12531] MUBADALA CAPITAL / PIERRE ET VACANCES",
+          "date": "10 Dec 2026",
+          "date_iso": "2026-12-10",
+          "page_url": "https://competition-cases.ec.europa.eu/cases/M.12531",
+          "pdf_url": "https://ec.europa.eu/competition/mergers/cases1/202650/M_12531_121.pdf",
+          "has_pdf": true,
+          "id": "eu_m_M_12531"
+        },
+        {
+          "title": "[M.12697] LBG / APOLLO FUNDS / FERNANDO GROUP",
+          "date": "09 Dec 2026",
+          "date_iso": "2026-12-09",
+          "page_url": "https://competition-cases.ec.europa.eu/cases/M.12697",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "eu_m_M_12697"
+        },
+        {
+          "title": "[M.12399] BRINK’S / NCR",
+          "date": "08 Dec 2026",
+          "date_iso": "2026-12-08",
+          "page_url": "https://competition-cases.ec.europa.eu/cases/M.12399",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "eu_m_M_12399"
+        },
         {
           "title": "[M.12706] DOUBLE HELIX / PLATINUM COMPASS / CONSTELLATION JV",
           "date": "08 Dec 2026",
           "date_iso": "2026-12-08",
           "page_url": "https://competition-cases.ec.europa.eu/cases/M.12706",
-          "pdf_url": "",
-          "has_pdf": false,
+          "pdf_url": "https://ec.europa.eu/competition/mergers/cases1/202650/M_12706_61.pdf",
+          "has_pdf": true,
           "id": "eu_m_M_12706"
+        },
+        {
+          "title": "[M.12631] SLB / KELVION",
+          "date": "08 Dec 2026",
+          "date_iso": "2026-12-08",
+          "page_url": "https://competition-cases.ec.europa.eu/cases/M.12631",
+          "pdf_url": "https://ec.europa.eu/competition/mergers/cases1/202650/M_12631_96.pdf",
+          "has_pdf": true,
+          "id": "eu_m_M_12631"
         },
         {
           "title": "[M.12577] VAR ENERGI / BLUENORD",
           "date": "08 Dec 2026",
           "date_iso": "2026-12-08",
           "page_url": "https://competition-cases.ec.europa.eu/cases/M.12577",
-          "pdf_url": "",
-          "has_pdf": false,
+          "pdf_url": "https://ec.europa.eu/competition/mergers/cases1/202650/M_12577_83.pdf",
+          "has_pdf": true,
           "id": "eu_m_M_12577"
+        },
+        {
+          "title": "[M.12500] TCL ELECTRONICS / SONY (HOME ENTERTAINMENT BUSINESS)",
+          "date": "07 Dec 2026",
+          "date_iso": "2026-12-07",
+          "page_url": "https://competition-cases.ec.europa.eu/cases/M.12500",
+          "pdf_url": "https://ec.europa.eu/competition/mergers/cases1/202650/M_12500_115.pdf",
+          "has_pdf": true,
+          "id": "eu_m_M_12500"
         },
         {
           "title": "[M.12701] KOCH / CHEYNE WALK TRUST / GETTY IMAGES",
@@ -1495,8 +1659,8 @@
           "date": "07 Dec 2026",
           "date_iso": "2026-12-07",
           "page_url": "https://competition-cases.ec.europa.eu/cases/M.12679",
-          "pdf_url": "",
-          "has_pdf": false,
+          "pdf_url": "https://ec.europa.eu/competition/mergers/cases1/202650/M_12679_52.pdf",
+          "has_pdf": true,
           "id": "eu_m_M_12679"
         },
         {
@@ -1504,18 +1668,9 @@
           "date": "07 Dec 2026",
           "date_iso": "2026-12-07",
           "page_url": "https://competition-cases.ec.europa.eu/cases/M.12615",
-          "pdf_url": "",
-          "has_pdf": false,
+          "pdf_url": "https://ec.europa.eu/competition/mergers/cases1/202650/M_12615_64.pdf",
+          "has_pdf": true,
           "id": "eu_m_M_12615"
-        },
-        {
-          "title": "[M.12500] TCL ELECTRONICS / SONY (HOME ENTERTAINMENT BUSINESS)",
-          "date": "07 Dec 2026",
-          "date_iso": "2026-12-07",
-          "page_url": "https://competition-cases.ec.europa.eu/cases/M.12500",
-          "pdf_url": "",
-          "has_pdf": false,
-          "id": "eu_m_M_12500"
         },
         {
           "title": "[M.12609] CERTARES / FS INTERNATIONAL / TRENITALIA FRANCE",
@@ -1576,8 +1731,8 @@
           "date": "01 Dec 2026",
           "date_iso": "2026-12-01",
           "page_url": "https://competition-cases.ec.europa.eu/cases/M.12566",
-          "pdf_url": "",
-          "has_pdf": false,
+          "pdf_url": "https://ec.europa.eu/competition/mergers/cases1/202650/M_12566_127.pdf",
+          "has_pdf": true,
           "id": "eu_m_M_12566"
         },
         {
@@ -1585,8 +1740,8 @@
           "date": "01 Dec 2026",
           "date_iso": "2026-12-01",
           "page_url": "https://competition-cases.ec.europa.eu/cases/M.12636",
-          "pdf_url": "",
-          "has_pdf": false,
+          "pdf_url": "https://ec.europa.eu/competition/mergers/cases1/202650/M_12636_95.pdf",
+          "has_pdf": true,
           "id": "eu_m_M_12636"
         },
         {
@@ -1738,10 +1893,37 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 1,
-      "docs_with_pdf": 1,
+      "doc_count": 4,
+      "docs_with_pdf": 4,
       "docs_without_pdf": 0,
       "documents": [
+        {
+          "title": "ADGMCFI-2025-365 — Sultan Abdulameer Meften Al Lami v. Federal Properties Limited",
+          "date": "10 Dec 2026",
+          "date_iso": "2026-12-10",
+          "page_url": "https://www.adgm.com/adgm-courts/judgments",
+          "pdf_url": "https://assets.adgm.com/download/assets/ADGMCFI-2025-365+-+471+-+472+-+Joint+Judgment+%28Determination+of+Claims%29+-+10122026+-+FINAL+-+SEALED/46a58c48f46611f1919f0eebe976b13a",
+          "has_pdf": true,
+          "id": "adgm_ADGMCFI-2025-365"
+        },
+        {
+          "title": "ADGMCFI-2025-471 — Sultan Abdulameer Meften Al Lami v. Federal Properties Limited",
+          "date": "10 Dec 2026",
+          "date_iso": "2026-12-10",
+          "page_url": "https://www.adgm.com/adgm-courts/judgments",
+          "pdf_url": "https://assets.adgm.com/download/assets/ADGMCFI-2025-365+-+471+-+472+-+Joint+Judgment+%28Determination+of+Claims%29+-+10122026+-+FINAL+-+SEALED/46a58c48f46611f1919f0eebe976b13a",
+          "has_pdf": true,
+          "id": "adgm_ADGMCFI-2025-471"
+        },
+        {
+          "title": "ADGMCFI-2025-472 — Federal Properties Limited v. Sultan Abdulameer Meften Al Lami",
+          "date": "10 Dec 2026",
+          "date_iso": "2026-12-10",
+          "page_url": "https://www.adgm.com/adgm-courts/judgments",
+          "pdf_url": "https://assets.adgm.com/download/assets/ADGMCFI-2025-365+-+471+-+472+-+Joint+Judgment+%28Determination+of+Claims%29+-+10122026+-+FINAL+-+SEALED/46a58c48f46611f1919f0eebe976b13a",
+          "has_pdf": true,
+          "id": "adgm_ADGMCFI-2025-472"
+        },
         {
           "title": "ADGMCFI-2026-452 — Ankiti Uday Bose v. INC42 Plus Media Private Limited & Nikhil Subramaniam",
           "date": "01 Dec 2026",
@@ -1876,10 +2058,28 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 5,
-      "docs_with_pdf": 5,
+      "doc_count": 7,
+      "docs_with_pdf": 7,
       "docs_without_pdf": 0,
       "documents": [
+        {
+          "title": "Barts Health NHS Trust v Ripa Begum: [2026] EAT 194",
+          "date": "10 Dec 2026",
+          "date_iso": "2026-12-10",
+          "page_url": "https://www.gov.uk/employment-appeal-tribunal-decisions/barts-health-nhs-trust-v-ripa-begum-2026-eat-194",
+          "pdf_url": "https://assets.publishing.service.gov.uk/media/6b1a845232c9f5eec411ed15/Barts_Health_NHS_Trust_v_Ripa_Begum__2026__EAT_194.pdf",
+          "has_pdf": true,
+          "id": "govuk_l-decisions_barts-health-nhs-trust-v-ripa-begum-2026-eat-194"
+        },
+        {
+          "title": "Tripod Partners Ltd v 1. Ms Michelle Appiah 2. Home Office: [2026] EAT 195",
+          "date": "09 Dec 2026",
+          "date_iso": "2026-12-09",
+          "page_url": "https://www.gov.uk/employment-appeal-tribunal-decisions/tripod-partners-ltd-v-1-ms-michelle-appiah-2-home-office-2026-eat-195",
+          "pdf_url": "https://assets.publishing.service.gov.uk/media/6b19607e32c9f5eec411ec65/Tripod_Partners_Ltd_v_1._Ms_Michelle_Appiah_2._Home_Office__2026__EAT_195.pdf",
+          "has_pdf": true,
+          "id": "govuk_rtners-ltd-v-1-ms-michelle-appiah-2-home-office-2026-eat-195"
+        },
         {
           "title": "Mr N Mendy v Motorola Solutions UK Ltd and others: [2026] EAT 181",
           "date": "07 Dec 2026",
@@ -1958,10 +2158,28 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 4,
-      "docs_with_pdf": 4,
+      "doc_count": 6,
+      "docs_with_pdf": 6,
       "docs_without_pdf": 0,
       "documents": [
+        {
+          "title": "Shenstone Properties Ltd v Marconi House RTM Company Ltd",
+          "date": "09 Dec 2026",
+          "date_iso": "2026-12-09",
+          "page_url": "https://caselaw.nationalarchives.gov.uk/ukut/lc/2026/490",
+          "pdf_url": "https://assets.caselaw.nationalarchives.gov.uk/d-8012a798-9735-44e4-a089-149d1a322357/d-8012a798-9735-44e4-a089-149d1a322357.pdf",
+          "has_pdf": true,
+          "id": "na_490"
+        },
+        {
+          "title": "Lorimer Patrick Tucker v London Borough of Waltham Forest",
+          "date": "08 Dec 2026",
+          "date_iso": "2026-12-08",
+          "page_url": "https://caselaw.nationalarchives.gov.uk/ukut/lc/2026/489",
+          "pdf_url": "https://assets.caselaw.nationalarchives.gov.uk/d-4a9544c9-763d-4e4b-967c-9845cb0eb2ff/d-4a9544c9-763d-4e4b-967c-9845cb0eb2ff.pdf",
+          "has_pdf": true,
+          "id": "na_489"
+        },
         {
           "title": "Sole Properties Management Limited v London Borough of Barnet",
           "date": "04 Dec 2026",
@@ -2056,10 +2274,28 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 15,
-      "docs_with_pdf": 15,
+      "doc_count": 18,
+      "docs_with_pdf": 18,
       "docs_without_pdf": 0,
       "documents": [
+        {
+          "title": "Jessica McDonald v The Commissioners for HMRC",
+          "date": "09 Dec 2026",
+          "date_iso": "2026-12-09",
+          "page_url": "https://caselaw.nationalarchives.gov.uk/ukftt/tc/2026/1663",
+          "pdf_url": "https://assets.caselaw.nationalarchives.gov.uk/d-6230e6d4-c921-4bbb-9342-be0e01c28e63/d-6230e6d4-c921-4bbb-9342-be0e01c28e63.pdf",
+          "has_pdf": true,
+          "id": "na_1663"
+        },
+        {
+          "title": "Gerard Markham v The Commissioners for HMRC",
+          "date": "08 Dec 2026",
+          "date_iso": "2026-12-08",
+          "page_url": "https://caselaw.nationalarchives.gov.uk/ukftt/tc/2026/1660",
+          "pdf_url": "https://assets.caselaw.nationalarchives.gov.uk/d-ea1b3c5a-b72b-4964-8627-46d4a9dded50/d-ea1b3c5a-b72b-4964-8627-46d4a9dded50.pdf",
+          "has_pdf": true,
+          "id": "na_1660"
+        },
         {
           "title": "Sahannah Properties Limited v The Commissioners for HMRC",
           "date": "07 Dec 2026",
@@ -2068,6 +2304,15 @@
           "pdf_url": "https://assets.caselaw.nationalarchives.gov.uk/d-d21e0f8c-3a0a-4541-8005-a4f8006c0f8a/d-d21e0f8c-3a0a-4541-8005-a4f8006c0f8a.pdf",
           "has_pdf": true,
           "id": "na_1654"
+        },
+        {
+          "title": "Fraser Capital Management Limited v The Commissioners for HMRC",
+          "date": "07 Dec 2026",
+          "date_iso": "2026-12-07",
+          "page_url": "https://caselaw.nationalarchives.gov.uk/ukftt/tc/2026/1662",
+          "pdf_url": "https://assets.caselaw.nationalarchives.gov.uk/d-f1383a0c-8f24-4193-8219-bb97b92788fe/d-f1383a0c-8f24-4193-8219-bb97b92788fe.pdf",
+          "has_pdf": true,
+          "id": "na_1662"
         },
         {
           "title": "Christopher Albiston v The Commissioners for HMRC",
@@ -2204,19 +2449,10 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 5,
+      "doc_count": 4,
       "docs_with_pdf": 0,
-      "docs_without_pdf": 5,
+      "docs_without_pdf": 4,
       "documents": [
-        {
-          "title": "Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission",
-          "date": "09 Dec 2026",
-          "date_iso": "2026-12-09",
-          "page_url": "https://www.sebi.gov.in/legal/circulars/dec-2026/extension-of-timelines-for-compliance-with-the-implementation-of-separate-business-unit-and-the-revised-half-yearly-report-submission-_106170.html",
-          "pdf_url": "",
-          "has_pdf": false,
-          "id": "106170"
-        },
         {
           "title": "Review of Framework related to exit offer in case of change in sponsor for REITs​",
           "date": "03 Dec 2026",
@@ -2262,10 +2498,19 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 5,
+      "doc_count": 6,
       "docs_with_pdf": 0,
-      "docs_without_pdf": 5,
+      "docs_without_pdf": 6,
       "documents": [
+        {
+          "title": "Gujarat Victory Forgings Limited - Prospectus",
+          "date": "10 Dec 2026",
+          "date_iso": "2026-12-10",
+          "page_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/gujarat-victory-forgings-limited-prospectus_106154.html",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "106154"
+        },
         {
           "title": "Integris Medtech Limited- Prospectus",
           "date": "09 Dec 2026",
@@ -2318,8 +2563,8 @@
       "label": "SEBI_LODR",
       "category": "",
       "website_url": "",
-      "status": "empty",
-      "error": null,
+      "status": "error",
+      "error": "Timeout after 67s",
       "doc_count": 0,
       "docs_with_pdf": 0,
       "docs_without_pdf": 0,
