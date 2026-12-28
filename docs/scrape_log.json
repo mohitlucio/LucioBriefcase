@@ -1,7 +1,7 @@
 {
-  "started_at": "2026-12-28 05:54:24 UTC",
-  "finished_at": "2026-12-28 06:04:23 UTC",
-  "duration_seconds": 598.8,
+  "started_at": "2026-12-28 16:12:10 UTC",
+  "finished_at": "2026-12-28 16:22:03 UTC",
+  "duration_seconds": 593.3,
   "date_range": {
     "from": "2026-12-01",
     "to": "2026-12-31"
@@ -11,9 +11,9 @@
   "sources_ok": 31,
   "sources_error": 11,
   "sources_empty": 51,
-  "total_documents": 385,
+  "total_documents": 388,
   "docs_with_pdf": 298,
-  "docs_without_pdf": 87,
+  "docs_without_pdf": 90,
   "source_details": [
     {
       "key": "RHP",
@@ -22,10 +22,37 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 21,
+      "doc_count": 24,
       "docs_with_pdf": 0,
-      "docs_without_pdf": 21,
+      "docs_without_pdf": 24,
       "documents": [
+        {
+          "title": "Oswal Cables Limited - Addendum to RHP",
+          "date": "24 Dec 2026",
+          "date_iso": "2026-12-24",
+          "page_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oswal-cables-limited-addendum-to-rhp_106501.html",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "106501"
+        },
+        {
+          "title": "Oswal Cables Limited - Price Band Advertisement",
+          "date": "23 Dec 2026",
+          "date_iso": "2026-12-23",
+          "page_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/oswal-cables-limited-price-band-advertisement_106503.html",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "106503"
+        },
+        {
+          "title": "Apar Advertisers Limited - Prospectus",
+          "date": "23 Dec 2026",
+          "date_iso": "2026-12-23",
+          "page_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/apar-advertisers-limited-prospectus_106499.html",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "106499"
+        },
         {
           "title": "Shriram Food Industry Limited - Red Herring Prospectus",
           "date": "23 Dec 2026",
@@ -1192,13 +1219,22 @@
           "id": "hr_reat_H-REAT-703-2026_0"
         },
         {
+          "title": "H-REAT-670-2022 — Varun Singla vs RPS INFRASTRUCTURE LIMITED",
+          "date": "22 Dec 2026",
+          "date_iso": "2026-12-22",
+          "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
+          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI3MDU2",
+          "has_pdf": true,
+          "id": "hr_reat_H-REAT-670-2022_1"
+        },
+        {
           "title": "H-REAT-719-2024 — Varun Singla and Another vs RPS INFRASTRUCTURE LIMITED",
           "date": "22 Dec 2026",
           "date_iso": "2026-12-22",
           "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
           "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI3MDYx",
           "has_pdf": true,
-          "id": "hr_reat_H-REAT-719-2024_1"
+          "id": "hr_reat_H-REAT-719-2024_2"
         },
         {
           "title": "H-REAT-710-2022 — RPS INFRASTRUCTURE LTD vs RAJENDER PRASAD SINGHAL",
@@ -1207,25 +1243,16 @@
           "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
           "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI3MDU5",
           "has_pdf": true,
-          "id": "hr_reat_H-REAT-710-2022_2"
+          "id": "hr_reat_H-REAT-710-2022_3"
         },
         {
-          "title": "H-REAT-670-2022 — Varun Singla vs RPS INFRASTRUCTURE LIMITED",
-          "date": "22 Dec 2026",
-          "date_iso": "2026-12-22",
-          "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
-          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI3MDU2",
-          "has_pdf": true,
-          "id": "hr_reat_H-REAT-670-2022_3"
-        },
-        {
-          "title": "H-REAT-446-2025 — M/S Anand Divine Developers Pvt.Ltd vs PARAMET KAUR CHAWLA",
+          "title": "H-REAT-195-2023 — DR DEEPIKA THAKRAL vs ALPHA G CORP",
           "date": "21 Dec 2026",
           "date_iso": "2026-12-21",
           "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
-          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI3MjMw",
+          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI2OTcw",
           "has_pdf": true,
-          "id": "hr_reat_H-REAT-446-2025_4"
+          "id": "hr_reat_H-REAT-195-2023_4"
         },
         {
           "title": "H-REAT-355-2024 — Ms Pareena Infrastructure Private Limited vs JAI PRAKASH",
@@ -1237,22 +1264,13 @@
           "id": "hr_reat_H-REAT-355-2024_5"
         },
         {
-          "title": "H-REAT-195-2023 — DR DEEPIKA THAKRAL vs ALPHA G CORP",
-          "date": "21 Dec 2026",
-          "date_iso": "2026-12-21",
-          "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
-          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI2OTcw",
-          "has_pdf": true,
-          "id": "hr_reat_H-REAT-195-2023_6"
-        },
-        {
           "title": "H-REAT-365-2024 — Ms Pareena Infrastructure Private Limited vs YATIN SHARMA",
           "date": "21 Dec 2026",
           "date_iso": "2026-12-21",
           "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
           "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI3MjI5",
           "has_pdf": true,
-          "id": "hr_reat_H-REAT-365-2024_7"
+          "id": "hr_reat_H-REAT-365-2024_6"
         },
         {
           "title": "H-REAT-356-2024 — Ms Pareena Infrastructure Private Limited vs PRABHAT KUMAR",
@@ -1261,16 +1279,16 @@
           "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
           "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI3MjI4",
           "has_pdf": true,
-          "id": "hr_reat_H-REAT-356-2024_8"
+          "id": "hr_reat_H-REAT-356-2024_7"
         },
         {
-          "title": "H-REAT-69-2026 — SRIFLEX PROJECTS P LTD vs HARAYAN REAL ESTATE REGULATORY AUTHORITY GURUGRAM",
-          "date": "18 Dec 2026",
-          "date_iso": "2026-12-18",
+          "title": "H-REAT-446-2025 — M/S Anand Divine Developers Pvt.Ltd vs PARAMET KAUR CHAWLA",
+          "date": "21 Dec 2026",
+          "date_iso": "2026-12-21",
           "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
-          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI3Mjgx",
+          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI3MjMw",
           "has_pdf": true,
-          "id": "hr_reat_H-REAT-69-2026_9"
+          "id": "hr_reat_H-REAT-446-2025_8"
         },
         {
           "title": "H-REAT-516-2026 — Imperia Structures Limited vs HARJEET KAUR DHILLON",
@@ -1279,7 +1297,16 @@
           "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
           "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI2OTcx",
           "has_pdf": true,
-          "id": "hr_reat_H-REAT-516-2026_10"
+          "id": "hr_reat_H-REAT-516-2026_9"
+        },
+        {
+          "title": "H-REAT-69-2026 — SRIFLEX PROJECTS P LTD vs HARAYAN REAL ESTATE REGULATORY AUTHORITY GURUGRAM",
+          "date": "18 Dec 2026",
+          "date_iso": "2026-12-18",
+          "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
+          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI3Mjgx",
+          "has_pdf": true,
+          "id": "hr_reat_H-REAT-69-2026_10"
         },
         {
           "title": "H-REAT-216-2025 — Advance India Projects Limited vs RAJKUMAR RANA",
@@ -1300,13 +1327,22 @@
           "id": "hr_reat_H-REAT-85-2024_12"
         },
         {
+          "title": "H-REAT-521-2025 — Priyadarshini vs OCUS SKYSCRAPERS REALTY LIMITED",
+          "date": "16 Dec 2026",
+          "date_iso": "2026-12-16",
+          "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
+          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI2NTk3",
+          "has_pdf": true,
+          "id": "hr_reat_H-REAT-521-2025_13"
+        },
+        {
           "title": "H-REAT-546-2024 — TG Buildwell Private Limited and others vs VIJAY KUMAR MENDIRATTA",
           "date": "16 Dec 2026",
           "date_iso": "2026-12-16",
           "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
           "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI2MjE5",
           "has_pdf": true,
-          "id": "hr_reat_H-REAT-546-2024_13"
+          "id": "hr_reat_H-REAT-546-2024_14"
         },
         {
           "title": "H-REAT-2-2023 — ADVANCE INDIA PROJECTS LIMITED vs NEHA SINGH",
@@ -1315,16 +1351,7 @@
           "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
           "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI2NTk5",
           "has_pdf": true,
-          "id": "hr_reat_H-REAT-2-2023_14"
-        },
-        {
-          "title": "H-REAT-521-2025 — Priyadarshini vs OCUS SKYSCRAPERS REALTY LIMITED",
-          "date": "16 Dec 2026",
-          "date_iso": "2026-12-16",
-          "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
-          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI2NTk3",
-          "has_pdf": true,
-          "id": "hr_reat_H-REAT-521-2025_15"
+          "id": "hr_reat_H-REAT-2-2023_15"
         },
         {
           "title": "H-REAT-718-2025 — Iris Plaza Pvt. Ltd. vs SUNITA MALHOTRA",
@@ -1354,13 +1381,13 @@
           "id": "hr_reat_H-REAT-93-2026_18"
         },
         {
-          "title": "H-REAT-731-2026 — Ajay Kumar Singh vs NEO DEVELOPERS PVT LTD",
+          "title": "H-REAT-426-2025 — BPTP Limited vs SHASHANK AGGARWAL AND TINA AGGARWAL",
           "date": "10 Dec 2026",
           "date_iso": "2026-12-10",
           "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
-          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1OTI1",
+          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NTc2",
           "has_pdf": true,
-          "id": "hr_reat_H-REAT-731-2026_19"
+          "id": "hr_reat_H-REAT-426-2025_19"
         },
         {
           "title": "H-REAT-737-2026 — Meera Sinha vs MS BURMAN ESTATE PVT LTD",
@@ -1372,49 +1399,13 @@
           "id": "hr_reat_H-REAT-737-2026_20"
         },
         {
-          "title": "H-REAT-426-2025 — BPTP Limited vs SHASHANK AGGARWAL AND TINA AGGARWAL",
+          "title": "H-REAT-731-2026 — Ajay Kumar Singh vs NEO DEVELOPERS PVT LTD",
           "date": "10 Dec 2026",
           "date_iso": "2026-12-10",
           "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
-          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NTc2",
+          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1OTI1",
           "has_pdf": true,
-          "id": "hr_reat_H-REAT-426-2025_21"
-        },
-        {
-          "title": "H-REAT-899-2024 — Anant Raj Ltd vs GAUTAM PURI",
-          "date": "09 Dec 2026",
-          "date_iso": "2026-12-09",
-          "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
-          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NTUw",
-          "has_pdf": true,
-          "id": "hr_reat_H-REAT-899-2024_22"
-        },
-        {
-          "title": "H-REAT-878-2024 — Anant Raj limited vs GAUTAM PURI",
-          "date": "09 Dec 2026",
-          "date_iso": "2026-12-09",
-          "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
-          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NTQ4",
-          "has_pdf": true,
-          "id": "hr_reat_H-REAT-878-2024_23"
-        },
-        {
-          "title": "H-REAT-335-2024 — Ms Pareena Infrastructure Private Limited vs YATIN AGGARWAL",
-          "date": "09 Dec 2026",
-          "date_iso": "2026-12-09",
-          "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
-          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NTQz",
-          "has_pdf": true,
-          "id": "hr_reat_H-REAT-335-2024_24"
-        },
-        {
-          "title": "H-REAT-293-2023 — PARSVNATH DEVELOPERS LIMITED vs KANTA GROVER",
-          "date": "09 Dec 2026",
-          "date_iso": "2026-12-09",
-          "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
-          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NTM2",
-          "has_pdf": true,
-          "id": "hr_reat_H-REAT-293-2023_25"
+          "id": "hr_reat_H-REAT-731-2026_21"
         },
         {
           "title": "H-REAT-353-2024 — Ms Pareena Infrastructure Private Limited vs AMIT KUMAR MALIK",
@@ -1423,52 +1414,43 @@
           "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
           "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NTQ1",
           "has_pdf": true,
-          "id": "hr_reat_H-REAT-353-2024_26"
+          "id": "hr_reat_H-REAT-353-2024_22"
         },
         {
-          "title": "H-REAT-628-2022 — PARSVNATH DEVELOPERS LIMITED vs DR SUKHVIR SINGH RATHI",
-          "date": "08 Dec 2026",
-          "date_iso": "2026-12-08",
+          "title": "H-REAT-293-2023 — PARSVNATH DEVELOPERS LIMITED vs KANTA GROVER",
+          "date": "09 Dec 2026",
+          "date_iso": "2026-12-09",
           "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
-          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NTAz",
+          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NTM2",
           "has_pdf": true,
-          "id": "hr_reat_H-REAT-628-2022_27"
+          "id": "hr_reat_H-REAT-293-2023_23"
         },
         {
-          "title": "H-REAT-605-2023 — Parsvnath Developers Limited vs LAJWANTI VASHISHT",
-          "date": "08 Dec 2026",
-          "date_iso": "2026-12-08",
+          "title": "H-REAT-899-2024 — Anant Raj Ltd vs GAUTAM PURI",
+          "date": "09 Dec 2026",
+          "date_iso": "2026-12-09",
           "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
-          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NDg4",
+          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NTUw",
           "has_pdf": true,
-          "id": "hr_reat_H-REAT-605-2023_28"
+          "id": "hr_reat_H-REAT-899-2024_24"
         },
         {
-          "title": "H-REAT-339-2022 — Parsvnath Developers Limited vs DR JS YADAV",
-          "date": "08 Dec 2026",
-          "date_iso": "2026-12-08",
+          "title": "H-REAT-335-2024 — Ms Pareena Infrastructure Private Limited vs YATIN AGGARWAL",
+          "date": "09 Dec 2026",
+          "date_iso": "2026-12-09",
           "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
-          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NTEw",
+          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NTQz",
           "has_pdf": true,
-          "id": "hr_reat_H-REAT-339-2022_29"
+          "id": "hr_reat_H-REAT-335-2024_25"
         },
         {
-          "title": "H-REAT-629-2022 — PARSVNATH DEVELOPERS LIMITED vs DIPTI JAIN",
-          "date": "08 Dec 2026",
-          "date_iso": "2026-12-08",
+          "title": "H-REAT-878-2024 — Anant Raj limited vs GAUTAM PURI",
+          "date": "09 Dec 2026",
+          "date_iso": "2026-12-09",
           "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
-          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NTA3",
+          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NTQ4",
           "has_pdf": true,
-          "id": "hr_reat_H-REAT-629-2022_30"
-        },
-        {
-          "title": "H-REAT-630-2022 — PARSVNATH DEVELOPERS LIMITED vs SANJAY KUMAR GOEL",
-          "date": "08 Dec 2026",
-          "date_iso": "2026-12-08",
-          "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
-          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NTA4",
-          "has_pdf": true,
-          "id": "hr_reat_H-REAT-630-2022_31"
+          "id": "hr_reat_H-REAT-878-2024_26"
         },
         {
           "title": "H-REAT-642-2022 — PARSVNATH DEVELOPERS LIMITED vs PRAVIN GOEL",
@@ -1477,7 +1459,43 @@
           "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
           "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NTAy",
           "has_pdf": true,
-          "id": "hr_reat_H-REAT-642-2022_32"
+          "id": "hr_reat_H-REAT-642-2022_27"
+        },
+        {
+          "title": "H-REAT-630-2022 — PARSVNATH DEVELOPERS LIMITED vs SANJAY KUMAR GOEL",
+          "date": "08 Dec 2026",
+          "date_iso": "2026-12-08",
+          "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
+          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NTA4",
+          "has_pdf": true,
+          "id": "hr_reat_H-REAT-630-2022_28"
+        },
+        {
+          "title": "H-REAT-629-2022 — PARSVNATH DEVELOPERS LIMITED vs DIPTI JAIN",
+          "date": "08 Dec 2026",
+          "date_iso": "2026-12-08",
+          "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
+          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NTA3",
+          "has_pdf": true,
+          "id": "hr_reat_H-REAT-629-2022_29"
+        },
+        {
+          "title": "H-REAT-628-2022 — PARSVNATH DEVELOPERS LIMITED vs DR SUKHVIR SINGH RATHI",
+          "date": "08 Dec 2026",
+          "date_iso": "2026-12-08",
+          "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
+          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NTAz",
+          "has_pdf": true,
+          "id": "hr_reat_H-REAT-628-2022_30"
+        },
+        {
+          "title": "H-REAT-339-2022 — Parsvnath Developers Limited vs DR JS YADAV",
+          "date": "08 Dec 2026",
+          "date_iso": "2026-12-08",
+          "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
+          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NTEw",
+          "has_pdf": true,
+          "id": "hr_reat_H-REAT-339-2022_31"
         },
         {
           "title": "H-REAT-338-2022 — Parsvnath Developers Limited vs BHIM SINGH PAWAR",
@@ -1486,7 +1504,7 @@
           "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
           "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NDkw",
           "has_pdf": true,
-          "id": "hr_reat_H-REAT-338-2022_33"
+          "id": "hr_reat_H-REAT-338-2022_32"
         },
         {
           "title": "H-REAT-627-2021 — Pravin Goel vs PARSVNATH DEVELOPERS LTD",
@@ -1495,7 +1513,16 @@
           "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
           "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NDk5",
           "has_pdf": true,
-          "id": "hr_reat_H-REAT-627-2021_34"
+          "id": "hr_reat_H-REAT-627-2021_33"
+        },
+        {
+          "title": "H-REAT-646-2023 — Parsvnath Developers Limited vs ROSHAN LAL SHARMA",
+          "date": "08 Dec 2026",
+          "date_iso": "2026-12-08",
+          "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
+          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NTEz",
+          "has_pdf": true,
+          "id": "hr_reat_H-REAT-646-2023_34"
         },
         {
           "title": "H-REAT-603-2022 — Jagdeep Kumar vs PARSVNATH DEVELOPERS LIMITED",
@@ -1507,31 +1534,31 @@
           "id": "hr_reat_H-REAT-603-2022_35"
         },
         {
-          "title": "H-REAT-797-2025 — M/s Anjali Promoters And Developers Pvt. Ltd vs MUNESH TYAGI",
-          "date": "08 Dec 2026",
-          "date_iso": "2026-12-08",
-          "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
-          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NTA2",
-          "has_pdf": true,
-          "id": "hr_reat_H-REAT-797-2025_36"
-        },
-        {
-          "title": "H-REAT-646-2023 — Parsvnath Developers Limited vs ROSHAN LAL SHARMA",
-          "date": "08 Dec 2026",
-          "date_iso": "2026-12-08",
-          "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
-          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NTEz",
-          "has_pdf": true,
-          "id": "hr_reat_H-REAT-646-2023_37"
-        },
-        {
           "title": "H-REAT-340-2022 — Parsvnath Developers Limited vs AMIT VOHRA",
           "date": "08 Dec 2026",
           "date_iso": "2026-12-08",
           "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
           "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NTE1",
           "has_pdf": true,
-          "id": "hr_reat_H-REAT-340-2022_38"
+          "id": "hr_reat_H-REAT-340-2022_36"
+        },
+        {
+          "title": "H-REAT-797-2025 — M/s Anjali Promoters And Developers Pvt. Ltd vs MUNESH TYAGI",
+          "date": "08 Dec 2026",
+          "date_iso": "2026-12-08",
+          "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
+          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NTA2",
+          "has_pdf": true,
+          "id": "hr_reat_H-REAT-797-2025_37"
+        },
+        {
+          "title": "H-REAT-605-2023 — Parsvnath Developers Limited vs LAJWANTI VASHISHT",
+          "date": "08 Dec 2026",
+          "date_iso": "2026-12-08",
+          "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
+          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI1NDg4",
+          "has_pdf": true,
+          "id": "hr_reat_H-REAT-605-2023_38"
         },
         {
           "title": "H-REAT-343-2024 — Ms Pareena Infrastructure Private Limited vs MANISH KUMAR",
@@ -1543,13 +1570,22 @@
           "id": "hr_reat_H-REAT-343-2024_39"
         },
         {
+          "title": "H-REAT-549-2026 — M/s MRG Infrabuild Pvt. Ltd. (Now known as M/s MRG Infrabuild LLP) vs MONIKA",
+          "date": "02 Dec 2026",
+          "date_iso": "2026-12-02",
+          "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
+          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI0MDg0",
+          "has_pdf": true,
+          "id": "hr_reat_H-REAT-549-2026_40"
+        },
+        {
           "title": "H-REAT-540-2026 — M/s MRG Infrabuild Pvt. Ltd. (Now known as M/s MRG Infrabuild LLP) vs GIRISH CHANDRA KANDPAL",
           "date": "02 Dec 2026",
           "date_iso": "2026-12-02",
           "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
           "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI0MDgz",
           "has_pdf": true,
-          "id": "hr_reat_H-REAT-540-2026_40"
+          "id": "hr_reat_H-REAT-540-2026_41"
         },
         {
           "title": "H-REAT-535-2026 — M/s MRG Infrabuild Pvt. Ltd. (Now known as M/s MRG Infrabuild LLP) vs MANJULA SHARAN",
@@ -1558,16 +1594,7 @@
           "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
           "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI0MDgy",
           "has_pdf": true,
-          "id": "hr_reat_H-REAT-535-2026_41"
-        },
-        {
-          "title": "H-REAT-549-2026 — M/s MRG Infrabuild Pvt. Ltd. (Now known as M/s MRG Infrabuild LLP) vs MONIKA",
-          "date": "02 Dec 2026",
-          "date_iso": "2026-12-02",
-          "page_url": "https://haryanarera.gov.in/admincontrol/judgements/3",
-          "pdf_url": "https://haryanarera.gov.in/assistancecontrol/viewOrderPdf/MzI0MDg0",
-          "has_pdf": true,
-          "id": "hr_reat_H-REAT-549-2026_42"
+          "id": "hr_reat_H-REAT-535-2026_42"
         },
         {
           "title": "H-REAT-826-2025 — Ms Emaar India Limited vs MAYANK MEHTA",
@@ -1711,15 +1738,6 @@
           "id": "ibbi_res_nclt_title_Resolution_date__nclt_"
         },
         {
-          "title": "Approval of Resolution Plan- Karanja Terminal & Logistics Private Limited [IA(IBC)(Plan)/35/MB/2026 in CP (IB)/154/MB/2025]",
-          "date": "04 Dec 2026",
-          "date_iso": "2026-12-04",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Resolution&date=&nclt=",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Resolution&date=&nclt=",
-          "has_pdf": true,
-          "id": "ibbi_res_nclt_title_Resolution_date__nclt_"
-        },
-        {
           "title": "Approval of Resolution Plan - Future Corporate Resources Private Limited [IA(IBC)(Plan)72(MB)2026 in C.P. (IB) 1113 (MB) 2022]",
           "date": "04 Dec 2026",
           "date_iso": "2026-12-04",
@@ -1739,6 +1757,15 @@
         },
         {
           "title": "Approval of Resolution Plan - Karanja Terminal & Logistics Private Limited [I.A. 1324 & 1629 of 2026, I.A. (IBC) (Plan)/35(MB)2026 in CP(IB) No. 154/MB/2025]",
+          "date": "04 Dec 2026",
+          "date_iso": "2026-12-04",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Resolution&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Resolution&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_res_nclt_title_Resolution_date__nclt_"
+        },
+        {
+          "title": "Approval of Resolution Plan- Karanja Terminal & Logistics Private Limited [IA(IBC)(Plan)/35/MB/2026 in CP (IB)/154/MB/2025]",
           "date": "04 Dec 2026",
           "date_iso": "2026-12-04",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Resolution&date=&nclt=",
@@ -1778,7 +1805,7 @@
       "docs_without_pdf": 0,
       "documents": [
         {
-          "title": "In the matter of ADHIRAJ CONSTRUCTIONS PRIVATE LIMITED [CP (IB) No. 1373/MB/2025]",
+          "title": "In the matter of RSA INFRAPROJECT PRIVATE LIMITED [CP(IB)No 37/CB/2025]",
           "date": "18 Dec 2026",
           "date_iso": "2026-12-18",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
@@ -1823,7 +1850,16 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
         },
         {
-          "title": "In the matter of ARADHYA BUILDCON PRIVATE LIMITED [C.P. (I.B) 92/(KB)2026]",
+          "title": "In the matter of ADHIRAJ CONSTRUCTIONS PRIVATE LIMITED [CP (IB) No. 1373/MB/2025]",
+          "date": "18 Dec 2026",
+          "date_iso": "2026-12-18",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
+        },
+        {
+          "title": "In the matter of SUMANGAL ISPAT PRIVATE LIMITED [310/KB/2024]",
           "date": "17 Dec 2026",
           "date_iso": "2026-12-17",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
@@ -1841,7 +1877,16 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
         },
         {
-          "title": "In the matter of SACHDEVA AND SONS RICE MILLS LIMITED [CP (IB) No.170/Chd/Pb/2024]",
+          "title": "In the matter of ARADHYA BUILDCON PRIVATE LIMITED [C.P. (I.B) 92/(KB)2026]",
+          "date": "17 Dec 2026",
+          "date_iso": "2026-12-17",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
+        },
+        {
+          "title": "In the matter of SRS REAL ESTATE LIMITED [CP (IB) No.5/Chd/Hry/2024]",
           "date": "16 Dec 2026",
           "date_iso": "2026-12-16",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
@@ -1859,18 +1904,9 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
         },
         {
-          "title": "In the matter of SRS REAL ESTATE LIMITED [CP (IB) No.5/Chd/Hry/2024]",
+          "title": "In the matter of SACHDEVA AND SONS RICE MILLS LIMITED [CP (IB) No.170/Chd/Pb/2024]",
           "date": "16 Dec 2026",
           "date_iso": "2026-12-16",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
-          "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
-        },
-        {
-          "title": "In the matter of NIRAMAYA HOSPITALS PRIVATE LIMITED [1146/2026]",
-          "date": "15 Dec 2026",
-          "date_iso": "2026-12-15",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
           "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
           "has_pdf": true,
@@ -1895,7 +1931,7 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
         },
         {
-          "title": "In the matter of ARAFA GOLD AND DIAMONDS PRIVATE LIMITED [C.P. (IB)/113/CHE/2026]",
+          "title": "In the matter of NIRAMAYA HOSPITALS PRIVATE LIMITED [1146/2026]",
           "date": "15 Dec 2026",
           "date_iso": "2026-12-15",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
@@ -1907,6 +1943,24 @@
           "title": "In the matter of SILVER MINE SILK PROCESSORS PRIVATE LIMITED [CP(IBC)/307(CHE)/2025]",
           "date": "15 Dec 2026",
           "date_iso": "2026-12-15",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
+        },
+        {
+          "title": "In the matter of ARAFA GOLD AND DIAMONDS PRIVATE LIMITED [C.P. (IB)/113/CHE/2026]",
+          "date": "15 Dec 2026",
+          "date_iso": "2026-12-15",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
+        },
+        {
+          "title": "In the matter of TELSTAR INDUSTRIES PRIVATE LIMITED [IA/1942(AHM)2026]",
+          "date": "14 Dec 2026",
+          "date_iso": "2026-12-14",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
           "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
           "has_pdf": true,
@@ -1931,34 +1985,25 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
         },
         {
-          "title": "In the matter of TELSTAR INDUSTRIES PRIVATE LIMITED [IA/1942(AHM)2026]",
-          "date": "14 Dec 2026",
-          "date_iso": "2026-12-14",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "title": "In the matter of LARGE LOGIC PRIVATE LIMITED [CP(IB)/24(CHE)2026]",
+          "date": "11 Dec 2026",
+          "date_iso": "2026-12-11",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
           "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_2"
         },
         {
           "title": "In the matter of GREEN OCEAN SHIPPING PRIVATE LIMITED [CP (IB) 94/CHE/2026]",
           "date": "11 Dec 2026",
           "date_iso": "2026-12-11",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
           "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_2"
         },
         {
-          "title": "In the matter of LARGE LOGIC PRIVATE LIMITED [CP(IB)/24(CHE)2026]",
-          "date": "11 Dec 2026",
-          "date_iso": "2026-12-11",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
-          "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
-        },
-        {
-          "title": "In the matter of SLN PROJECTS PRIVATE LIMITED [CP(IB) No. 129/HYD/2025]",
+          "title": "In the matter of Anil Contractors Private Limited [C.P. (IB)/61/CB/2026]",
           "date": "10 Dec 2026",
           "date_iso": "2026-12-10",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
@@ -1967,7 +2012,7 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_2"
         },
         {
-          "title": "In the matter of Anil Contractors Private Limited [C.P. (IB)/61/CB/2026]",
+          "title": "In the matter of SLN PROJECTS PRIVATE LIMITED [CP(IB) No. 129/HYD/2025]",
           "date": "10 Dec 2026",
           "date_iso": "2026-12-10",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
@@ -1994,7 +2039,7 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_2"
         },
         {
-          "title": "In the matter of BUDDING MERCANTILE COMPANY PRIVATE LIMITED [CP (IB)/1021/MB/2023]",
+          "title": "In the matter of Budding Mercantile Company Private Limited [C.P. (IB) No. 1021/(MB)/2023]",
           "date": "09 Dec 2026",
           "date_iso": "2026-12-09",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
@@ -2012,15 +2057,6 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_2"
         },
         {
-          "title": "In the matter of Budding Mercantile Company Private Limited [C.P. (IB) No. 1021/(MB)/2023]",
-          "date": "09 Dec 2026",
-          "date_iso": "2026-12-09",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
-          "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_2"
-        },
-        {
           "title": "In the matter of BERRYS AUTO ANCILLARIES PRIVATE LIMITED [CP IB No. 600/ND/2025]",
           "date": "09 Dec 2026",
           "date_iso": "2026-12-09",
@@ -2030,7 +2066,25 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_2"
         },
         {
+          "title": "In the matter of BUDDING MERCANTILE COMPANY PRIVATE LIMITED [CP (IB)/1021/MB/2023]",
+          "date": "09 Dec 2026",
+          "date_iso": "2026-12-09",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_2"
+        },
+        {
           "title": "In the matter of ASAHI INFRASTRUCTURE AND PROJECTS LIMITED [C.P. (IB)/1030/MB/2025]",
+          "date": "08 Dec 2026",
+          "date_iso": "2026-12-08",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_2"
+        },
+        {
+          "title": "In the matter of WARDWIZ INDIA SOLUTIONS PRIVATE LIMITED [CP(IB) NO. 523 (mb) 2022]",
           "date": "08 Dec 2026",
           "date_iso": "2026-12-08",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
@@ -2057,16 +2111,25 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_2"
         },
         {
-          "title": "In the matter of WARDWIZ INDIA SOLUTIONS PRIVATE LIMITED [CP(IB) NO. 523 (mb) 2022]",
-          "date": "08 Dec 2026",
-          "date_iso": "2026-12-08",
+          "title": "In the matter of Aditya Coke Private Limited [C.P.(IB)/268(AHM)2025]",
+          "date": "07 Dec 2026",
+          "date_iso": "2026-12-07",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
           "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
           "has_pdf": true,
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_2"
         },
         {
-          "title": "In the matter of Aditya Coke Private Limited [C.P.(IB)/268(AHM)2025]",
+          "title": "In the matter of Asia Coke Private Limited [CP(IB)/98(CHE)2025]",
+          "date": "07 Dec 2026",
+          "date_iso": "2026-12-07",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_2"
+        },
+        {
+          "title": "In the matter of MAHALA COKE PRODUCTS PRIVATE LIMITED [CP/25/2025]",
           "date": "07 Dec 2026",
           "date_iso": "2026-12-07",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
@@ -2093,43 +2156,52 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_2"
         },
         {
+          "title": "In the matter of PODDAR HOUSING AND DEVELOPMENT LIMITED [CP (IB) No. 28/MB/2026]",
+          "date": "07 Dec 2026",
+          "date_iso": "2026-12-07",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_3"
+        },
+        {
           "title": "In the matter of JVPD PROPERTIES PRIVATE LIMITED [395/MB/2020]",
           "date": "07 Dec 2026",
           "date_iso": "2026-12-07",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
           "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_2"
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_3"
         },
         {
           "title": "In the matter of MAHALA COKE PRODUCTS PRIVATE LIMITED [CP/25/2025]",
           "date": "07 Dec 2026",
           "date_iso": "2026-12-07",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
           "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_2"
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_3"
         },
         {
-          "title": "In the matter of ADITYA COKE PRIVATE LIMITED [CP/268/2025]",
+          "title": "In the matter of Wellman Coke India Limited [C.P.(IB)/144(KB)2025]",
           "date": "07 Dec 2026",
           "date_iso": "2026-12-07",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
           "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_2"
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_3"
         },
         {
-          "title": "In the matter of Asia Coke Private Limited [CP(IB)/98(CHE)2025]",
+          "title": "In the matter of Haldia Coke & Chemicals Pvt. Ltd. [CP(IB)/136(CHE)2023]",
           "date": "07 Dec 2026",
           "date_iso": "2026-12-07",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
           "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_2"
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_3"
         },
         {
-          "title": "In the matter of ASIA COKE PRIVATE LIMITED [CP/98/2025]",
+          "title": "In the matter of HALDIA COKE AND CHEMICALS PRIVATE LIMITED [CP/136/2023]",
           "date": "07 Dec 2026",
           "date_iso": "2026-12-07",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
@@ -2165,34 +2237,7 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_3"
         },
         {
-          "title": "In the matter of Mahala Coke Products Pvt. Ltd. [CP (IB) No. 25/CB/2025]",
-          "date": "07 Dec 2026",
-          "date_iso": "2026-12-07",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
-          "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_3"
-        },
-        {
-          "title": "In the matter of HALDIA COKE AND CHEMICALS PRIVATE LIMITED [CP/136/2023]",
-          "date": "07 Dec 2026",
-          "date_iso": "2026-12-07",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
-          "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_3"
-        },
-        {
-          "title": "In the matter of ADITYA COKE PRIVATE LIMITED [CP/268/2025]",
-          "date": "07 Dec 2026",
-          "date_iso": "2026-12-07",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
-          "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_3"
-        },
-        {
-          "title": "In the matter of Wellman Coke India Limited [C.P.(IB)/144(KB)2025]",
+          "title": "In the matter of WELLMAN COKE INDIA LIMITED [CP/144/2025]",
           "date": "07 Dec 2026",
           "date_iso": "2026-12-07",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
@@ -2210,7 +2255,7 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_3"
         },
         {
-          "title": "In the matter of WELLMAN COKE INDIA LIMITED [CP/144/2025]",
+          "title": "In the matter of ADITYA COKE PRIVATE LIMITED [CP/268/2025]",
           "date": "07 Dec 2026",
           "date_iso": "2026-12-07",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
@@ -2219,16 +2264,7 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_3"
         },
         {
-          "title": "In the matter of Aditya Coke Private Limited [C.P.(IB)/268(AHM)2025]",
-          "date": "07 Dec 2026",
-          "date_iso": "2026-12-07",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
-          "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_3"
-        },
-        {
-          "title": "In the matter of EWYNDOTHA INFRA VENTURES PRIVATE LIMITED [CP(IB)/206/BB/2026]",
+          "title": "In the matter of Ewyndotha Infra Ventures Private Limited [CP(IB) No. 206/BB/2026]",
           "date": "04 Dec 2026",
           "date_iso": "2026-12-04",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
@@ -2237,7 +2273,7 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_3"
         },
         {
-          "title": "In the matter of Ewyndotha Infra Ventures Private Limited [CP(IB) No. 206/BB/2026]",
+          "title": "In the matter of EWYNDOTHA INFRA VENTURES PRIVATE LIMITED [CP(IB)/206/BB/2026]",
           "date": "04 Dec 2026",
           "date_iso": "2026-12-04",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
@@ -2264,7 +2300,7 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_3"
         },
         {
-          "title": "In the matter of Mamata Milk and Milk Products Private Limited [CP (IB) 220 (MB) 2025]",
+          "title": "In the matter of MAMATA MILK AND MILK PRODUCTS PRIVATE LIMITED [C.P. (IB)/220/MB/2025]",
           "date": "03 Dec 2026",
           "date_iso": "2026-12-03",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
@@ -2273,7 +2309,7 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_3"
         },
         {
-          "title": "In the matter of ASTER PRIVATE LIMITED [IA(IBC)/1701/2026]",
+          "title": "In the matter of IMPACT THERAPEUTICS LIMITED [CP(IB) No. 806 (MB) 2025]",
           "date": "02 Dec 2026",
           "date_iso": "2026-12-02",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
@@ -2285,49 +2321,22 @@
           "title": "In the matter of Impact Therapeutics Limited [CP (IB) No. 806 (MB) 2025]",
           "date": "02 Dec 2026",
           "date_iso": "2026-12-02",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
           "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_3"
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_4"
         },
         {
           "title": "In the matter of ARUNIMA CONSTRUCTIONS PRIVATE LIMITED [C.P. (IB)/124/ALD/2025]",
           "date": "02 Dec 2026",
           "date_iso": "2026-12-02",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
-          "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_3"
-        },
-        {
-          "title": "In the matter of Impact Therapeutics Limited [CP (IB) No. 806 (MB) 2025]",
-          "date": "02 Dec 2026",
-          "date_iso": "2026-12-02",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
           "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
           "has_pdf": true,
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_4"
         },
         {
-          "title": "In the matter of AVA Merchandising Solutions Private Limited [IA No. 3560 of 2026 in CP (IB) No.174/(PB)/2026]",
-          "date": "01 Dec 2026",
-          "date_iso": "2026-12-01",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
-          "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_4"
-        },
-        {
-          "title": "In the matter of BASUTI SALES AND TRADING PRIVATE LIMITED [C.P. (IB)/678/MB/2025]",
-          "date": "01 Dec 2026",
-          "date_iso": "2026-12-01",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
-          "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_4"
-        },
-        {
-          "title": "In the matter of ETHNIC TOBACCO (INDIA) LIMITED [CP(IB)/30/7/AMR/2021]",
+          "title": "In the matter of Basuti Sales and Trading Private Limited [C.P. (IB)/678/MB/2025]",
           "date": "01 Dec 2026",
           "date_iso": "2026-12-01",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
@@ -2345,16 +2354,7 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_4"
         },
         {
-          "title": "In the matter of IND TOB INTERNATIONAL PRIVATE LIMITED [CP(IB)/33/7/AMR/2021]",
-          "date": "01 Dec 2026",
-          "date_iso": "2026-12-01",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
-          "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_4"
-        },
-        {
-          "title": "In the matter of AVA MERCHANDISING SOLUTIONS PRIVATE LIMITED [CP (IB) No.174/(PB)/2026 AND IA No. 3560 of 2026]",
+          "title": "In the matter of AVA Merchandising Solutions Private Limited [IA No. 3560 of 2026 in CP (IB) No.174/(PB)/2026]",
           "date": "01 Dec 2026",
           "date_iso": "2026-12-01",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
@@ -2372,7 +2372,34 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_4"
         },
         {
+          "title": "In the matter of IND TOB INTERNATIONAL PRIVATE LIMITED [CP(IB)/33/7/AMR/2021]",
+          "date": "01 Dec 2026",
+          "date_iso": "2026-12-01",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_4"
+        },
+        {
           "title": "In the matter of DELIUS PHARMACEUTICALS PRIVATE LIMITED [147(PB)/2026]",
+          "date": "01 Dec 2026",
+          "date_iso": "2026-12-01",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_4"
+        },
+        {
+          "title": "In the matter of AVA MERCHANDISING SOLUTIONS PRIVATE LIMITED [CP (IB) No.174/(PB)/2026 AND IA No. 3560 of 2026]",
+          "date": "01 Dec 2026",
+          "date_iso": "2026-12-01",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_4"
+        },
+        {
+          "title": "In the matter of ETHNIC TOBACCO (INDIA) LIMITED [CP(IB)/30/7/AMR/2021]",
           "date": "01 Dec 2026",
           "date_iso": "2026-12-01",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
@@ -2819,15 +2846,6 @@
           "id": "eu_instru_FS_100403"
         },
         {
-          "title": "[FS.100412] KKR / BRIDGEPOINT / DCC ENERGY",
-          "date": "08 Dec 2026",
-          "date_iso": "2026-12-08",
-          "page_url": "https://competition-cases.ec.europa.eu/cases/FS.100412",
-          "pdf_url": "",
-          "has_pdf": false,
-          "id": "eu_instru_FS_100412"
-        },
-        {
           "title": "[FS.100413] CVC / DIF",
           "date": "08 Dec 2026",
           "date_iso": "2026-12-08",
@@ -2835,6 +2853,15 @@
           "pdf_url": "",
           "has_pdf": false,
           "id": "eu_instru_FS_100413"
+        },
+        {
+          "title": "[FS.100412] KKR / BRIDGEPOINT / DCC ENERGY",
+          "date": "08 Dec 2026",
+          "date_iso": "2026-12-08",
+          "page_url": "https://competition-cases.ec.europa.eu/cases/FS.100412",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "eu_instru_FS_100412"
         }
       ]
     },
@@ -3450,20 +3477,20 @@
           "id": "cat_2026-12_17497725_Association_of_Consumer_Support"
         },
         {
-          "title": "17505725 Dr Andrés Herane-Vives v AXA PPP Healthcare Limited & Another - Ruling (Recusal Application)",
-          "date": "11 Dec 2026",
-          "date_iso": "2026-12-11",
-          "page_url": "https://www.catribunal.org.uk/judgments",
-          "pdf_url": "https://www.catribunal.org.uk/sites/cat/files/2026-12/17505725%20Dr%20Andr%C3%A9s%20Herane-Vives%20v%20AXA%20PPP%20Healthcare%20Limited%20%26%20Another%20-%20Ruling%20%28Recusal%20Application%29%20%2011%20Dec%202026.pdf",
-          "has_pdf": true,
-          "id": "cat_2026-12_17505725_Dr_Andr_s_Herane-Vives_v_AXA_PP"
-        },
-        {
           "title": "17505725 Dr Andrés Herane-Vives v AXA PPP Healthcare Limited & Another - Ruling (CMC Attendance)",
           "date": "8 Dec 2026",
           "date_iso": "2026-12-08",
           "page_url": "https://www.catribunal.org.uk/judgments",
           "pdf_url": "https://www.catribunal.org.uk/sites/cat/files/2026-12/17505725%20Dr%20Andr%C3%A9s%20Herane-Vives%20v%20AXA%20PPP%20Healthcare%20Limited%20%26%20Another%20-%20Ruling%20%28CMC%20Attendance%29%20%208%20Dec%202026%20%202.pdf",
+          "has_pdf": true,
+          "id": "cat_2026-12_17505725_Dr_Andr_s_Herane-Vives_v_AXA_PP"
+        },
+        {
+          "title": "17505725 Dr Andrés Herane-Vives v AXA PPP Healthcare Limited & Another - Ruling (Recusal Application)",
+          "date": "11 Dec 2026",
+          "date_iso": "2026-12-11",
+          "page_url": "https://www.catribunal.org.uk/judgments",
+          "pdf_url": "https://www.catribunal.org.uk/sites/cat/files/2026-12/17505725%20Dr%20Andr%C3%A9s%20Herane-Vives%20v%20AXA%20PPP%20Healthcare%20Limited%20%26%20Another%20-%20Ruling%20%28Recusal%20Application%29%20%2011%20Dec%202026.pdf",
           "has_pdf": true,
           "id": "cat_2026-12_17505725_Dr_Andr_s_Herane-Vives_v_AXA_PP"
         },
