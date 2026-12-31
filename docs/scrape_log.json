@@ -1,18 +1,18 @@
 {
-  "started_at": "2026-12-31 14:18:13 UTC",
-  "finished_at": "2026-12-31 14:28:09 UTC",
-  "duration_seconds": 596.7,
+  "started_at": "2026-12-31 23:23:37 UTC",
+  "finished_at": "2026-12-31 23:32:47 UTC",
+  "duration_seconds": 550.6,
   "date_range": {
     "from": "2026-12-01",
     "to": "2026-12-31"
   },
   "total_sources": 93,
   "sources_scraped": 93,
-  "sources_ok": 37,
+  "sources_ok": 31,
   "sources_error": 11,
-  "sources_empty": 45,
-  "total_documents": 431,
-  "docs_with_pdf": 334,
+  "sources_empty": 51,
+  "total_documents": 416,
+  "docs_with_pdf": 319,
   "docs_without_pdf": 97,
   "source_details": [
     {
@@ -841,67 +841,12 @@
       "label": "RBI_MD",
       "category": "",
       "website_url": "",
-      "status": "ok",
+      "status": "empty",
       "error": null,
-      "doc_count": 6,
-      "docs_with_pdf": 6,
+      "doc_count": 0,
+      "docs_with_pdf": 0,
       "docs_without_pdf": 0,
-      "documents": [
-        {
-          "title": "[Rural Co-operative Banks] Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
-          "date": "10 Dec 2026",
-          "date_iso": "2026-12-10",
-          "page_url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13783",
-          "pdf_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT328BCA4858C4147498DB4EB9DDBEADC61EE.PDF",
-          "has_pdf": true,
-          "id": "rbi_md_13783"
-        },
-        {
-          "title": "[Financial Market] Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026",
-          "date": "21 Dec 2026",
-          "date_iso": "2026-12-21",
-          "page_url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13794",
-          "pdf_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/482MD899818B40F4949EB888F22F5E9D21197.PDF",
-          "has_pdf": true,
-          "id": "rbi_md_13794"
-        },
-        {
-          "title": "[Financial Market] Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
-          "date": "04 Dec 2026",
-          "date_iso": "2026-12-04",
-          "page_url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13779",
-          "pdf_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/481MD0412202608B5237576CB42A1B20F7B2EAD66F3F0.PDF",
-          "has_pdf": true,
-          "id": "rbi_md_13779"
-        },
-        {
-          "title": "[Payment and Settlement System] Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
-          "date": "24 Dec 2026",
-          "date_iso": "2026-12-24",
-          "page_url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13808",
-          "pdf_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/485MD188CA09AFA434EBF9CBB47A64AF8AD38.PDF",
-          "has_pdf": true,
-          "id": "rbi_md_13808"
-        },
-        {
-          "title": "[Payment and Settlement System] Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026",
-          "date": "24 Dec 2026",
-          "date_iso": "2026-12-24",
-          "page_url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13807",
-          "pdf_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/484MD241220269420711B02724BCAA0968EF562A3B5BD.PDF",
-          "has_pdf": true,
-          "id": "rbi_md_13807"
-        },
-        {
-          "title": "[Payment and Settlement System] Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
-          "date": "24 Dec 2026",
-          "date_iso": "2026-12-24",
-          "page_url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13806",
-          "pdf_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/483MD234CE71310B5406C882267FD20999F9A.PDF",
-          "has_pdf": true,
-          "id": "rbi_md_13806"
-        }
-      ]
+      "documents": []
     },
     {
       "key": "RBI_MC",
@@ -992,22 +937,12 @@
       "label": "RBI_MD_RCB",
       "category": "",
       "website_url": "",
-      "status": "ok",
+      "status": "empty",
       "error": null,
-      "doc_count": 1,
-      "docs_with_pdf": 1,
+      "doc_count": 0,
+      "docs_with_pdf": 0,
       "docs_without_pdf": 0,
-      "documents": [
-        {
-          "title": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
-          "date": "10 Dec 2026",
-          "date_iso": "2026-12-10",
-          "page_url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13783",
-          "pdf_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT328BCA4858C4147498DB4EB9DDBEADC61EE.PDF",
-          "has_pdf": true,
-          "id": "rbi_md_409_13783"
-        }
-      ]
+      "documents": []
     },
     {
       "key": "RBI_MD_AIFI",
@@ -1045,20 +980,20 @@
       "docs_without_pdf": 0,
       "documents": [
         {
-          "title": "आईआरडीएआई (बीमा मध्यस्थ) (संशोधन) विनियम, 2026 के अंतर्गत टैगिंग आवश्यकताओं की प्रयोज्यता के संबंध में स्पष्टीकरण / Clarification Regarding Applicability of Tagging Requirements under IRDAI (Insurance Intermediaries) (Amendment) Regulations, 2026",
-          "date": "31 Dec 2026",
-          "date_iso": "2026-12-31",
-          "page_url": "https://irdai.gov.in/circulars",
-          "pdf_url": "https://irdai.gov.in/documents/37343/365525/Clarification+Regarding+Applicability+of+Tagging+Requirements+under+IRDAI+%28Insurance+Intermediaries%29+%28Amendment%29+Regulations%2C+2026.pdf/28c4e7e3-42c8-65e3-6ed5-7b9af4a7c5fd?version=1.0&t=1798722165582&download=true",
-          "has_pdf": true,
-          "id": "irdai__________________________________________31-12-2026"
-        },
-        {
           "title": "बीमा मध्यस्थों द्वारा प्राधिकरण के निर्धारित ऑनलाइन शुल्क पोर्टल के माध्यम से वार्षिक शुल्क जमा करने का तरीका / Mode of remittance of Annual fees by Insurance Intermediaries through the designated online Fee portal of the Authority",
           "date": "31 Dec 2026",
           "date_iso": "2026-12-31",
           "page_url": "https://irdai.gov.in/circulars",
           "pdf_url": "https://irdai.gov.in/documents/37343/365525/Mode+of+remittance+of+Annual+fees+by+Insurance+Intermediaries+through+the+designated+online+Fee+portal+of+the+Authority.pdf/b32ca8ce-8658-e80d-865f-6db5ac49ac62?version=1.0&t=1798726555332&download=true",
+          "has_pdf": true,
+          "id": "irdai__________________________________________31-12-2026"
+        },
+        {
+          "title": "आईआरडीएआई (बीमा मध्यस्थ) (संशोधन) विनियम, 2026 के अंतर्गत टैगिंग आवश्यकताओं की प्रयोज्यता के संबंध में स्पष्टीकरण / Clarification Regarding Applicability of Tagging Requirements under IRDAI (Insurance Intermediaries) (Amendment) Regulations, 2026",
+          "date": "31 Dec 2026",
+          "date_iso": "2026-12-31",
+          "page_url": "https://irdai.gov.in/circulars",
+          "pdf_url": "https://irdai.gov.in/documents/37343/365525/Clarification+Regarding+Applicability+of+Tagging+Requirements+under+IRDAI+%28Insurance+Intermediaries%29+%28Amendment%29+Regulations%2C+2026.pdf/28c4e7e3-42c8-65e3-6ed5-7b9af4a7c5fd?version=1.0&t=1798722165582&download=true",
           "has_pdf": true,
           "id": "irdai__________________________________________31-12-2026"
         }
@@ -1926,16 +1861,7 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
         },
         {
-          "title": "In the matter of RSA INFRAPROJECT PRIVATE LIMITED [CP(IB)No 37/CB/2025]",
-          "date": "18 Dec 2026",
-          "date_iso": "2026-12-18",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
-          "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
-        },
-        {
-          "title": "In the matter of WISDOM REALTORS PRIVATE LIMITED [C.P. (IB)/158/ND/2026]",
+          "title": "In the matter of SUUMAYA INDUSTRIES LIMITED [C.P. (IB) No. 1104/MB/2023]",
           "date": "18 Dec 2026",
           "date_iso": "2026-12-18",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
@@ -1962,7 +1888,7 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
         },
         {
-          "title": "In the matter of SUUMAYA INDUSTRIES LIMITED [C.P. (IB) No. 1104/MB/2023]",
+          "title": "In the matter of RSA INFRAPROJECT PRIVATE LIMITED [CP(IB)No 37/CB/2025]",
           "date": "18 Dec 2026",
           "date_iso": "2026-12-18",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
@@ -1981,6 +1907,15 @@
         },
         {
           "title": "In the matter of ADHIRAJ CONSTRUCTIONS PRIVATE LIMITED [CP (IB) No. 1373/MB/2025]",
+          "date": "18 Dec 2026",
+          "date_iso": "2026-12-18",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
+        },
+        {
+          "title": "In the matter of WISDOM REALTORS PRIVATE LIMITED [C.P. (IB)/158/ND/2026]",
           "date": "18 Dec 2026",
           "date_iso": "2026-12-18",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
@@ -2034,6 +1969,15 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
         },
         {
+          "title": "In the matter of SRS REAL ESTATE LIMITED [CP (IB) No.5/Chd/Hry/2024]",
+          "date": "16 Dec 2026",
+          "date_iso": "2026-12-16",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
+        },
+        {
           "title": "In the matter of VIGNESHWARA DEVELOPWELL PRIVATE LIMITED [TP (Co. Act)-22/PB/2025 Old CP No. 885/2015]",
           "date": "16 Dec 2026",
           "date_iso": "2026-12-16",
@@ -2052,7 +1996,7 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
         },
         {
-          "title": "In the matter of SRS REAL ESTATE LIMITED [CP (IB) No.5/Chd/Hry/2024]",
+          "title": "In the matter of SACHDEVA AND SONS RICE MILLS LIMITED [CP (IB) No.170/Chd/Pb/2024]",
           "date": "16 Dec 2026",
           "date_iso": "2026-12-16",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
@@ -2061,9 +2005,9 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
         },
         {
-          "title": "In the matter of SACHDEVA AND SONS RICE MILLS LIMITED [CP (IB) No.170/Chd/Pb/2024]",
-          "date": "16 Dec 2026",
-          "date_iso": "2026-12-16",
+          "title": "In the matter of NIRAMAYA HOSPITALS PRIVATE LIMITED [1146/2026]",
+          "date": "15 Dec 2026",
+          "date_iso": "2026-12-15",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
           "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
           "has_pdf": true,
@@ -2088,36 +2032,18 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
         },
         {
+          "title": "In the matter of VISTAAR LOGISTIC PRIVATE LIMITED [CP (IB) No. 1030/MB/2024]",
+          "date": "15 Dec 2026",
+          "date_iso": "2026-12-15",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_2"
+        },
+        {
           "title": "In the matter of NIRAMAYA HOSPITALS PRIVATE LIMITED [1146/2026]",
           "date": "15 Dec 2026",
           "date_iso": "2026-12-15",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=",
-          "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt_"
-        },
-        {
-          "title": "In the matter of ARAFA GOLD AND DIAMONDS PRIVATE LIMITED [C.P. (IB)/113/CHE/2026]",
-          "date": "15 Dec 2026",
-          "date_iso": "2026-12-15",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
-          "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_2"
-        },
-        {
-          "title": "In the matter of J S B CEMENT LLP [C.P. (IB)/41/GHY/2026]",
-          "date": "15 Dec 2026",
-          "date_iso": "2026-12-15",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
-          "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_2"
-        },
-        {
-          "title": "In the matter of CEDENT PRIVATE LIMITED [CP IB-390(ND)/2026]",
-          "date": "14 Dec 2026",
-          "date_iso": "2026-12-14",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
           "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
           "has_pdf": true,
@@ -2142,9 +2068,9 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_2"
         },
         {
-          "title": "In the matter of GREEN OCEAN SHIPPING PRIVATE LIMITED [CP (IB) 94/CHE/2026]",
-          "date": "11 Dec 2026",
-          "date_iso": "2026-12-11",
+          "title": "In the matter of CEDENT PRIVATE LIMITED [CP IB-390(ND)/2026]",
+          "date": "14 Dec 2026",
+          "date_iso": "2026-12-14",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
           "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
           "has_pdf": true,
@@ -2160,18 +2086,9 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_2"
         },
         {
-          "title": "In the matter of NEW MODERN TECHNOMECH PRIVATE LIMITED [57/CB/2025]",
-          "date": "10 Dec 2026",
-          "date_iso": "2026-12-10",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
-          "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_2"
-        },
-        {
-          "title": "In the matter of Anil Contractors Private Limited [C.P. (IB)/61/CB/2026]",
-          "date": "10 Dec 2026",
-          "date_iso": "2026-12-10",
+          "title": "In the matter of GREEN OCEAN SHIPPING PRIVATE LIMITED [CP (IB) 94/CHE/2026]",
+          "date": "11 Dec 2026",
+          "date_iso": "2026-12-11",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
           "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
           "has_pdf": true,
@@ -2187,7 +2104,25 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_2"
         },
         {
+          "title": "In the matter of NEW MODERN TECHNOMECH PRIVATE LIMITED [57/CB/2025]",
+          "date": "10 Dec 2026",
+          "date_iso": "2026-12-10",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_2"
+        },
+        {
           "title": "In the matter of BHARAT BENEFICATION & POWER PRIVATE LIMITED [CP (IB) No. 23/CB/2024]",
+          "date": "10 Dec 2026",
+          "date_iso": "2026-12-10",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_2"
+        },
+        {
+          "title": "In the matter of Anil Contractors Private Limited [C.P. (IB)/61/CB/2026]",
           "date": "10 Dec 2026",
           "date_iso": "2026-12-10",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=2",
@@ -2295,7 +2230,7 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_3"
         },
         {
-          "title": "In the matter of JVPD PROPERTIES PRIVATE LIMITED [395/MB/2020]",
+          "title": "In the matter of Mahala Coke Products Pvt. Ltd. [CP (IB) No. 25/CB/2025]",
           "date": "07 Dec 2026",
           "date_iso": "2026-12-07",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
@@ -2313,15 +2248,6 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_3"
         },
         {
-          "title": "In the matter of Wellman Coke India Limited [C.P.(IB)/144(KB)2025]",
-          "date": "07 Dec 2026",
-          "date_iso": "2026-12-07",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
-          "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_3"
-        },
-        {
           "title": "In the matter of PODDAR HOUSING AND DEVELOPMENT LIMITED [CP (IB) No. 28/MB/2026]",
           "date": "07 Dec 2026",
           "date_iso": "2026-12-07",
@@ -2331,7 +2257,7 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_3"
         },
         {
-          "title": "In the matter of Mahala Coke Products Pvt. Ltd. [CP (IB) No. 25/CB/2025]",
+          "title": "In the matter of Wellman Coke India Limited [C.P.(IB)/144(KB)2025]",
           "date": "07 Dec 2026",
           "date_iso": "2026-12-07",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
@@ -2340,7 +2266,7 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_3"
         },
         {
-          "title": "In the matter of Aditya Coke Private Limited [C.P.(IB)/268(AHM)2025]",
+          "title": "In the matter of JVPD PROPERTIES PRIVATE LIMITED [395/MB/2020]",
           "date": "07 Dec 2026",
           "date_iso": "2026-12-07",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
@@ -2358,7 +2284,7 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_3"
         },
         {
-          "title": "In the matter of HALDIA COKE AND CHEMICALS PRIVATE LIMITED [CP/136/2023]",
+          "title": "In the matter of Aditya Coke Private Limited [C.P.(IB)/268(AHM)2025]",
           "date": "07 Dec 2026",
           "date_iso": "2026-12-07",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
@@ -2368,6 +2294,15 @@
         },
         {
           "title": "In the matter of Haldia Coke & Chemicals Pvt. Ltd. [CP(IB)/136(CHE)2023]",
+          "date": "07 Dec 2026",
+          "date_iso": "2026-12-07",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_3"
+        },
+        {
+          "title": "In the matter of HALDIA COKE AND CHEMICALS PRIVATE LIMITED [CP/136/2023]",
           "date": "07 Dec 2026",
           "date_iso": "2026-12-07",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=3",
@@ -2430,7 +2365,7 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_3"
         },
         {
-          "title": "In the matter of SATYAM DESIGNERS PRIVATE LIMITED [C.P.(IB)/276(AHM)2026]",
+          "title": "In the matter of MAMATA MILK AND MILK PRODUCTS PRIVATE LIMITED [C.P. (IB)/220/MB/2025]",
           "date": "03 Dec 2026",
           "date_iso": "2026-12-03",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
@@ -2439,7 +2374,7 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_4"
         },
         {
-          "title": "In the matter of MAMATA MILK AND MILK PRODUCTS PRIVATE LIMITED [C.P. (IB)/220/MB/2025]",
+          "title": "In the matter of SATYAM DESIGNERS PRIVATE LIMITED [C.P.(IB)/276(AHM)2026]",
           "date": "03 Dec 2026",
           "date_iso": "2026-12-03",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
@@ -2457,6 +2392,15 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_4"
         },
         {
+          "title": "In the matter of ARUNIMA CONSTRUCTIONS PRIVATE LIMITED [C.P. (IB)/124/ALD/2025]",
+          "date": "02 Dec 2026",
+          "date_iso": "2026-12-02",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_4"
+        },
+        {
           "title": "In the matter of Impact Therapeutics Limited [CP (IB) No. 806 (MB) 2025]",
           "date": "02 Dec 2026",
           "date_iso": "2026-12-02",
@@ -2467,15 +2411,6 @@
         },
         {
           "title": "In the matter of ASTER PRIVATE LIMITED [IA(IBC)/1701/2026]",
-          "date": "02 Dec 2026",
-          "date_iso": "2026-12-02",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
-          "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_4"
-        },
-        {
-          "title": "In the matter of ARUNIMA CONSTRUCTIONS PRIVATE LIMITED [C.P. (IB)/124/ALD/2025]",
           "date": "02 Dec 2026",
           "date_iso": "2026-12-02",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
@@ -2502,24 +2437,6 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_4"
         },
         {
-          "title": "In the matter of AVA Merchandising Solutions Private Limited [IA No. 3560 of 2026 in CP (IB) No.174/(PB)/2026]",
-          "date": "01 Dec 2026",
-          "date_iso": "2026-12-01",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
-          "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_4"
-        },
-        {
-          "title": "In the matter of D. P. Jain and Co. Infrastructure Private Limited [CP (IB) 673(MB) 2025]",
-          "date": "01 Dec 2026",
-          "date_iso": "2026-12-01",
-          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
-          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
-          "has_pdf": true,
-          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_4"
-        },
-        {
           "title": "In the matter of INTERNATIONAL AMUSEMENT LIMITED [C.P. (IB) No. 318(PB)/2026]",
           "date": "01 Dec 2026",
           "date_iso": "2026-12-01",
@@ -2529,7 +2446,7 @@
           "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_4"
         },
         {
-          "title": "In the matter of AVA MERCHANDISING SOLUTIONS PRIVATE LIMITED [CP (IB) No.174/(PB)/2026 AND IA No. 3560 of 2026]",
+          "title": "In the matter of AVA Merchandising Solutions Private Limited [IA No. 3560 of 2026 in CP (IB) No.174/(PB)/2026]",
           "date": "01 Dec 2026",
           "date_iso": "2026-12-01",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
@@ -2548,6 +2465,24 @@
         },
         {
           "title": "In the matter of DELIUS PHARMACEUTICALS PRIVATE LIMITED [147(PB)/2026]",
+          "date": "01 Dec 2026",
+          "date_iso": "2026-12-01",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_4"
+        },
+        {
+          "title": "In the matter of AVA MERCHANDISING SOLUTIONS PRIVATE LIMITED [CP (IB) No.174/(PB)/2026 AND IA No. 3560 of 2026]",
+          "date": "01 Dec 2026",
+          "date_iso": "2026-12-01",
+          "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
+          "pdf_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
+          "has_pdf": true,
+          "id": "ibbi_adm_nclt_title_Admission_date__nclt__page_4"
+        },
+        {
+          "title": "In the matter of D. P. Jain and Co. Infrastructure Private Limited [CP (IB) 673(MB) 2025]",
           "date": "01 Dec 2026",
           "date_iso": "2026-12-01",
           "page_url": "https://ibbi.gov.in/orders/nclt?title=Admission&date=&nclt=&page=4",
@@ -2994,15 +2929,6 @@
           "id": "eu_instru_FS_100403"
         },
         {
-          "title": "[FS.100413] CVC / DIF",
-          "date": "08 Dec 2026",
-          "date_iso": "2026-12-08",
-          "page_url": "https://competition-cases.ec.europa.eu/cases/FS.100413",
-          "pdf_url": "",
-          "has_pdf": false,
-          "id": "eu_instru_FS_100413"
-        },
-        {
           "title": "[FS.100412] KKR / BRIDGEPOINT / DCC ENERGY",
           "date": "08 Dec 2026",
           "date_iso": "2026-12-08",
@@ -3010,6 +2936,15 @@
           "pdf_url": "",
           "has_pdf": false,
           "id": "eu_instru_FS_100412"
+        },
+        {
+          "title": "[FS.100413] CVC / DIF",
+          "date": "08 Dec 2026",
+          "date_iso": "2026-12-08",
+          "page_url": "https://competition-cases.ec.europa.eu/cases/FS.100413",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "eu_instru_FS_100413"
         }
       ]
     },
@@ -3189,10 +3124,19 @@
       "website_url": "",
       "status": "ok",
       "error": null,
-      "doc_count": 54,
-      "docs_with_pdf": 54,
+      "doc_count": 55,
+      "docs_with_pdf": 55,
       "docs_without_pdf": 0,
       "documents": [
+        {
+          "title": "Mrs N Khan v The Nightingale Group Ltd: 6011507/2025",
+          "date": "03 Dec 2026",
+          "date_iso": "2026-12-03",
+          "page_url": "https://www.gov.uk/employment-tribunal-decisions/mrs-n-khan-v-the-nightingale-group-ltd-6011507-slash-2025",
+          "pdf_url": "https://assets.publishing.service.gov.uk/media/6b3646151825cd19aaf71032/Neelam_Khan_v_The_Nightingale_Group_Ltd_6011507.2025.pdf",
+          "has_pdf": true,
+          "id": "govuk_ns_mrs-n-khan-v-the-nightingale-group-ltd-6011507-slash-2025"
+        },
         {
           "title": "C Littler v Marks & Spencer plc: 6029888/2025",
           "date": "10 Dec 2026",
@@ -4883,44 +4827,24 @@
       "label": "SEBI_LODR",
       "category": "",
       "website_url": "",
-      "status": "ok",
+      "status": "empty",
       "error": null,
-      "doc_count": 1,
-      "docs_with_pdf": 1,
+      "doc_count": 0,
+      "docs_with_pdf": 0,
       "docs_without_pdf": 0,
-      "documents": [
-        {
-          "title": "Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) (Fourth Amendment) Regulations, 2026",
-          "date": "31 Dec, 2026",
-          "date_iso": "2026-12-31",
-          "page_url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-fourth-amendment-regulations-2026_106562.html",
-          "pdf_url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798695609650.pdf",
-          "has_pdf": true,
-          "id": "sebi_reg_106562"
-        }
-      ]
+      "documents": []
     },
     {
       "key": "SEBI_ICDR",
       "label": "SEBI_ICDR",
       "category": "",
       "website_url": "",
-      "status": "ok",
+      "status": "empty",
       "error": null,
-      "doc_count": 1,
-      "docs_with_pdf": 1,
+      "doc_count": 0,
+      "docs_with_pdf": 0,
       "docs_without_pdf": 0,
-      "documents": [
-        {
-          "title": "Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) (Second Amendment) Regulations, 2026",
-          "date": "31 Dec, 2026",
-          "date_iso": "2026-12-31",
-          "page_url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-issue-of-capital-and-disclosure-requirements-second-amendment-regulations-2026_106564.html",
-          "pdf_url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798695651353.pdf",
-          "has_pdf": true,
-          "id": "sebi_reg_106564"
-        }
-      ]
+      "documents": []
     },
     {
       "key": "SEBI_TAKEOVER",
@@ -4939,31 +4863,12 @@
       "label": "SEBI_AIF",
       "category": "",
       "website_url": "",
-      "status": "ok",
+      "status": "empty",
       "error": null,
-      "doc_count": 2,
-      "docs_with_pdf": 2,
+      "doc_count": 0,
+      "docs_with_pdf": 0,
       "docs_without_pdf": 0,
-      "documents": [
-        {
-          "title": "Securities and Exchange Board of India (Alternative Investment Funds) (Fourth Amendment) Regulations, 2026",
-          "date": "31 Dec, 2026",
-          "date_iso": "2026-12-31",
-          "page_url": "https://www.sebi.gov.in/legal/regulations/dec-2026/securities-and-exchange-board-of-india-alternative-investment-funds-fourth-amendment-regulations-2026_106555.html",
-          "pdf_url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1798693078871.pdf",
-          "has_pdf": true,
-          "id": "sebi_reg_106555"
-        },
-        {
-          "title": "Maharashtra State Electricity Distribution Company Limited- DRHP Maharashtra State Electricity Distribution Company Limited- Draft Abridged Prospectus",
-          "date": "02 Dec, 2026",
-          "date_iso": "2026-12-02",
-          "page_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/maharashtra-state-electricity-distribution-company-limited-drhp_83102.html",
-          "pdf_url": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1796293101877.pdf",
-          "has_pdf": true,
-          "id": "sebi_reg_83102"
-        }
-      ]
+      "documents": []
     },
     {
       "key": "RBI_FEMA_DIR",
@@ -4994,58 +4899,12 @@
       "label": "RBI_FEMA_NOTIF",
       "category": "",
       "website_url": "",
-      "status": "ok",
+      "status": "empty",
       "error": null,
-      "doc_count": 5,
-      "docs_with_pdf": 5,
+      "doc_count": 0,
+      "docs_with_pdf": 0,
       "docs_without_pdf": 0,
-      "documents": [
-        {
-          "title": "Centralized Digital Repository of Legacy FC-GPR filings in FIRMS Portal",
-          "date": "31 Dec 2026",
-          "date_iso": "2026-12-31",
-          "page_url": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=13819&fn=5&Mode=0",
-          "pdf_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT360B25255E717D74ACE83E554433BD0578A.PDF",
-          "has_pdf": true,
-          "id": "rbi_fema_13819"
-        },
-        {
-          "title": "Customer Service by Authorised Persons – Cross-border Transactions",
-          "date": "29 Dec 2026",
-          "date_iso": "2026-12-29",
-          "page_url": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=13809&fn=5&Mode=0",
-          "pdf_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI3503EA23F08B6BC429FB31034542EBB00FB.PDF",
-          "has_pdf": true,
-          "id": "rbi_fema_13809"
-        },
-        {
-          "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
-          "date": "08 Dec 2026",
-          "date_iso": "2026-12-08",
-          "page_url": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=13780&fn=5&Mode=0",
-          "pdf_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/FEMA39650812202634A163EDD7A049878618D09B497B08CD.PDF",
-          "has_pdf": true,
-          "id": "rbi_fema_13780"
-        },
-        {
-          "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
-          "date": "04 Dec 2026",
-          "date_iso": "2026-12-04",
-          "page_url": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=13778&fn=5&Mode=0",
-          "pdf_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT325D84D5ADBC17A44FFB0615FF4731BD2DF.PDF",
-          "has_pdf": true,
-          "id": "rbi_fema_13778"
-        },
-        {
-          "title": "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment",
-          "date": "03 Dec 2026",
-          "date_iso": "2026-12-03",
-          "page_url": "https://www.rbi.org.in/scripts/FS_Notification.aspx?Id=13773&fn=5&Mode=0",
-          "pdf_url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NOTI320F5687EE410C14F3192976DA802643D45.PDF",
-          "has_pdf": true,
-          "id": "rbi_fema_13773"
-        }
-      ]
+      "documents": []
     }
   ],
   "partial_scrape": false
