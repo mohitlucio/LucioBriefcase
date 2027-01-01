@@ -1,19 +1,19 @@
 {
-  "started_at": "2027-01-01 06:25:43 UTC",
-  "finished_at": "2027-01-01 06:34:53 UTC",
-  "duration_seconds": 550.7,
+  "started_at": "2027-01-01 19:42:41 UTC",
+  "finished_at": "2027-01-01 19:52:48 UTC",
+  "duration_seconds": 606.3,
   "date_range": {
     "from": "2027-01-01",
     "to": "2027-01-31"
   },
   "total_sources": 93,
   "sources_scraped": 93,
-  "sources_ok": 0,
+  "sources_ok": 3,
   "sources_error": 13,
-  "sources_empty": 80,
-  "total_documents": 0,
-  "docs_with_pdf": 0,
-  "docs_without_pdf": 0,
+  "sources_empty": 77,
+  "total_documents": 4,
+  "docs_with_pdf": 1,
+  "docs_without_pdf": 3,
   "source_details": [
     {
       "key": "RHP",
@@ -32,12 +32,31 @@
       "label": "DRHP",
       "category": "",
       "website_url": "",
-      "status": "empty",
+      "status": "ok",
       "error": null,
-      "doc_count": 0,
+      "doc_count": 2,
       "docs_with_pdf": 0,
-      "docs_without_pdf": 0,
-      "documents": []
+      "docs_without_pdf": 2,
+      "documents": [
+        {
+          "title": "Aggcon Equipments Limited - DRHP",
+          "date": "01 Jan 2027",
+          "date_iso": "2027-01-01",
+          "page_url": "https://www.sebi.gov.in/filings/public-issues/jan-2027/aggcon-equipments-limited-drhp_106613.html",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "106613"
+        },
+        {
+          "title": "Zepto Limited- Addendum to UDRHP-I",
+          "date": "01 Jan 2027",
+          "date_iso": "2027-01-01",
+          "page_url": "https://www.sebi.gov.in/filings/public-issues/jan-2027/zepto-limited-addendum-to-udrhp-i_106611.html",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "106611"
+        }
+      ]
     },
     {
       "key": "RIGHTS_LOF",
@@ -512,12 +531,22 @@
       "label": "INX_CIRC",
       "category": "",
       "website_url": "",
-      "status": "empty",
+      "status": "ok",
       "error": null,
-      "doc_count": 0,
-      "docs_with_pdf": 0,
+      "doc_count": 1,
+      "docs_with_pdf": 1,
       "docs_without_pdf": 0,
-      "documents": []
+      "documents": [
+        {
+          "title": "[20270101-5] Voluntary Delisting of U.S.$12,500,000 Floating Rate Notes due 2029 and U.S.$10,000,000 Floating Rate Notes due 2028 issued by Kinara Capital Private Limited",
+          "date": "01 Jan 2027",
+          "date_iso": "2027-01-01",
+          "page_url": "https://www.indiainx.com/markets/CircularsLR.aspx",
+          "pdf_url": "https://www.indiainx.com/circulars/20270101-5/20270101-5.pdf",
+          "has_pdf": true,
+          "id": "inx_circ_20270101-5"
+        }
+      ]
     },
     {
       "key": "INX_ISSUER",
@@ -1028,12 +1057,22 @@
       "label": "SEBI_CIRCULARS",
       "category": "",
       "website_url": "",
-      "status": "empty",
+      "status": "ok",
       "error": null,
-      "doc_count": 0,
+      "doc_count": 1,
       "docs_with_pdf": 0,
-      "docs_without_pdf": 0,
-      "documents": []
+      "docs_without_pdf": 1,
+      "documents": [
+        {
+          "title": "Removal of Additional Disclosure Framework",
+          "date": "01 Jan 2027",
+          "date_iso": "2027-01-01",
+          "page_url": "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html",
+          "pdf_url": "",
+          "has_pdf": false,
+          "id": "106609"
+        }
+      ]
     },
     {
       "key": "SEBI_FINAL_OFFER",
